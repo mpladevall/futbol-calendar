@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:30:03.589Z",
+ "updated": "2026-11-30T16:58:38.812Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -7940,6 +7940,21 @@
    "importance": "6th (20 pts) vs 12th (16 pts)."
   },
   {
+   "id": "fd-564797",
+   "utcDate": "2026-12-19T13:00:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Sevilla FC",
+   "away": "Santander",
+   "homeCode": "SEV",
+   "awayCode": "SAN",
+   "venue": "Estadio Ramón Sánchez Pizjuán",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "5th (22 pts) vs 7th (20 pts)."
+  },
+  {
    "id": "fd-558480",
    "utcDate": "2026-12-19T14:00:00Z",
    "code": "SA",
@@ -8060,6 +8075,21 @@
    "importance": "5th (21 pts) vs 16th (12 pts)."
   },
   {
+   "id": "fd-564791",
+   "utcDate": "2026-12-19T15:15:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "homeCode": "VAL",
+   "awayCode": "ESP",
+   "venue": "Estadio de Mestalla",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "16th (13 pts) vs 12th (15 pts)."
+  },
+  {
    "id": "fd-558479",
    "utcDate": "2026-12-19T17:00:00Z",
    "code": "SA",
@@ -8073,6 +8103,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "5th (27 pts) vs 4th (29 pts)."
+  },
+  {
+   "id": "fd-564792",
+   "utcDate": "2026-12-19T17:30:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "homeCode": "OSA",
+   "awayCode": "VIL",
+   "venue": "Estadio El Sadar",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "11th (16 pts) vs 10th (18 pts)."
   },
   {
    "id": "fd-560700",
@@ -8120,19 +8165,19 @@
    "importance": "2nd (33 pts) vs 7th (21 pts)."
   },
   {
-   "id": "fd-564788",
-   "utcDate": "2026-12-20T00:00:00Z",
+   "id": "fd-564793",
+   "utcDate": "2026-12-19T20:00:00Z",
    "code": "PD",
    "competition": "La Liga",
    "stageLabel": "Matchday 17",
-   "home": "Athletic",
-   "away": "Real Betis",
-   "homeCode": "ATH",
-   "awayCode": "BET",
-   "venue": "San Mamés",
+   "home": "Barça",
+   "away": "Real Sociedad",
+   "homeCode": "FCB",
+   "awayCode": "RSO",
+   "venue": "Camp Nou",
    "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "8th (19 pts) vs 4th (27 pts)."
+   "highlight": "barca",
+   "importance": "Barça are top of the table and face the 6th-placed side."
   },
   {
    "id": "fd-564789",
@@ -8150,126 +8195,6 @@
    "importance": "Relegation fight: 18th vs 17th, 0 points apart."
   },
   {
-   "id": "fd-564790",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Alavés",
-   "away": "Elche",
-   "homeCode": "ALA",
-   "awayCode": "ELC",
-   "venue": "Estadio de Mendizorroza",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "9th (19 pts) vs 19th (11 pts)."
-  },
-  {
-   "id": "fd-564791",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "homeCode": "VAL",
-   "awayCode": "ESP",
-   "venue": "Estadio de Mestalla",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "16th (13 pts) vs 12th (15 pts)."
-  },
-  {
-   "id": "fd-564792",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "homeCode": "OSA",
-   "awayCode": "VIL",
-   "venue": "Estadio El Sadar",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "11th (16 pts) vs 10th (18 pts)."
-  },
-  {
-   "id": "fd-564793",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Barça",
-   "away": "Real Sociedad",
-   "homeCode": "FCB",
-   "awayCode": "RSO",
-   "venue": "Camp Nou",
-   "status": "SCHEDULED",
-   "highlight": "barca",
-   "importance": "Barça are top of the table and face the 6th-placed side."
-  },
-  {
-   "id": "fd-564794",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Celta",
-   "away": "Atleti",
-   "homeCode": "CEL",
-   "awayCode": "ATL",
-   "venue": "Estadio de Balaídos",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "15th (13 pts) vs 2nd (34 pts)."
-  },
-  {
-   "id": "fd-564795",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "homeCode": "RAY",
-   "awayCode": "MAL",
-   "venue": "Estadio del Rayo Vallecano",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "14th (15 pts) vs 20th (5 pts)."
-  },
-  {
-   "id": "fd-564796",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Deportivo",
-   "away": "Real Madrid",
-   "homeCode": "DEP",
-   "awayCode": "RMA",
-   "venue": "Estadio Abanca-Riazor",
-   "status": "SCHEDULED",
-   "highlight": "madrid",
-   "importance": "13th (15 pts) vs 3rd (33 pts)."
-  },
-  {
-   "id": "fd-564797",
-   "utcDate": "2026-12-20T00:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 17",
-   "home": "Sevilla FC",
-   "away": "Santander",
-   "homeCode": "SEV",
-   "awayCode": "SAN",
-   "venue": "Estadio Ramón Sánchez Pizjuán",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "5th (22 pts) vs 7th (20 pts)."
-  },
-  {
    "id": "fd-558484",
    "utcDate": "2026-12-20T11:30:00Z",
    "code": "SA",
@@ -8283,6 +8208,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "16th (9 pts) vs 9th (19 pts)."
+  },
+  {
+   "id": "fd-564795",
+   "utcDate": "2026-12-20T13:00:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "homeCode": "RAY",
+   "awayCode": "MAL",
+   "venue": "Estadio del Rayo Vallecano",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "14th (15 pts) vs 20th (5 pts)."
   },
   {
    "id": "fd-560693",
@@ -8375,6 +8315,21 @@
    "importance": "3rd (23 pts) vs 9th (14 pts)."
   },
   {
+   "id": "fd-564794",
+   "utcDate": "2026-12-20T15:15:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Celta",
+   "away": "Atleti",
+   "homeCode": "CEL",
+   "awayCode": "ATL",
+   "venue": "Estadio de Balaídos",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "15th (13 pts) vs 2nd (34 pts)."
+  },
+  {
    "id": "fd-560699",
    "utcDate": "2026-12-20T16:30:00Z",
    "code": "PL",
@@ -8420,6 +8375,21 @@
    "importance": "10th (16 pts) vs 17th (9 pts)."
   },
   {
+   "id": "fd-564790",
+   "utcDate": "2026-12-20T17:30:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Alavés",
+   "away": "Elche",
+   "homeCode": "ALA",
+   "awayCode": "ELC",
+   "venue": "Estadio de Mendizorroza",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "9th (19 pts) vs 19th (11 pts)."
+  },
+  {
    "id": "fd-565893",
    "utcDate": "2026-12-20T18:30:00Z",
    "code": "BL1",
@@ -8448,6 +8418,36 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "12th (15 pts) vs 8th (19 pts)."
+  },
+  {
+   "id": "fd-564796",
+   "utcDate": "2026-12-20T20:00:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "homeCode": "DEP",
+   "awayCode": "RMA",
+   "venue": "Estadio Abanca-Riazor",
+   "status": "SCHEDULED",
+   "highlight": "madrid",
+   "importance": "13th (15 pts) vs 3rd (33 pts)."
+  },
+  {
+   "id": "fd-564788",
+   "utcDate": "2026-12-21T20:00:00Z",
+   "code": "PD",
+   "competition": "La Liga",
+   "stageLabel": "Matchday 17",
+   "home": "Athletic",
+   "away": "Real Betis",
+   "homeCode": "ATH",
+   "awayCode": "BET",
+   "venue": "San Mamés",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "8th (19 pts) vs 4th (27 pts)."
   },
   {
    "id": "fd-560701",
