@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:02:35.766Z",
+ "updated": "2026-12-08T07:45:44.736Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -59,14 +59,14 @@
     {
      "pos": 5,
      "team": "Sevilla FC",
-     "played": 14,
-     "won": 6,
+     "played": 15,
+     "won": 7,
      "draw": 4,
      "lost": 4,
-     "gf": 22,
-     "ga": 22,
-     "gd": 0,
-     "pts": 22,
+     "gf": 28,
+     "ga": 23,
+     "gd": 5,
+     "pts": 25,
      "highlight": null
     },
     {
@@ -254,13 +254,13 @@
     {
      "pos": 20,
      "team": "Málaga",
-     "played": 14,
+     "played": 15,
      "won": 0,
      "draw": 5,
-     "lost": 9,
-     "gf": 12,
-     "ga": 28,
-     "gd": -16,
+     "lost": 10,
+     "gf": 13,
+     "ga": 34,
+     "gd": -21,
      "pts": 5,
      "highlight": null
     }
@@ -1392,13 +1392,13 @@
     {
      "pos": 12,
      "team": "Cagliari",
-     "played": 13,
+     "played": 14,
      "won": 5,
      "draw": 1,
-     "lost": 7,
-     "gf": 10,
-     "ga": 18,
-     "gd": -8,
+     "lost": 8,
+     "gf": 11,
+     "ga": 21,
+     "gd": -10,
      "pts": 16,
      "highlight": null
     },
@@ -1444,31 +1444,44 @@
     {
      "pos": 16,
      "team": "Fiorentina",
-     "played": 13,
-     "won": 2,
+     "played": 14,
+     "won": 3,
      "draw": 3,
      "lost": 8,
-     "gf": 17,
-     "ga": 29,
-     "gd": -12,
-     "pts": 9,
+     "gf": 20,
+     "ga": 30,
+     "gd": -10,
+     "pts": 12,
      "highlight": null
     },
     {
      "pos": 17,
-     "team": "Sassuolo",
-     "played": 13,
-     "won": 2,
-     "draw": 3,
-     "lost": 8,
-     "gf": 16,
-     "ga": 31,
-     "gd": -15,
-     "pts": 9,
+     "team": "Venezia FC",
+     "played": 14,
+     "won": 3,
+     "draw": 1,
+     "lost": 10,
+     "gf": 10,
+     "ga": 26,
+     "gd": -16,
+     "pts": 10,
      "highlight": null
     },
     {
      "pos": 18,
+     "team": "Sassuolo",
+     "played": 14,
+     "won": 2,
+     "draw": 3,
+     "lost": 9,
+     "gf": 17,
+     "ga": 33,
+     "gd": -16,
+     "pts": 9,
+     "highlight": null
+    },
+    {
+     "pos": 19,
      "team": "Udinese",
      "played": 14,
      "won": 2,
@@ -1481,7 +1494,7 @@
      "highlight": null
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Parma",
      "played": 14,
      "won": 2,
@@ -1491,19 +1504,6 @@
      "ga": 26,
      "gd": -16,
      "pts": 8,
-     "highlight": null
-    },
-    {
-     "pos": 20,
-     "team": "Venezia FC",
-     "played": 13,
-     "won": 2,
-     "draw": 1,
-     "lost": 10,
-     "gf": 8,
-     "ga": 25,
-     "gd": -17,
-     "pts": 7,
      "highlight": null
     }
    ]
@@ -1749,367 +1749,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd-560632",
-   "utcDate": "2026-11-07T12:30:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 10",
-   "home": "Leeds United",
-   "away": "Tottenham",
-   "homeCode": "LEE",
-   "awayCode": "TOT",
-   "venue": "Elland Road",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-564744",
-   "utcDate": "2026-11-07T13:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 12",
-   "home": "Málaga",
-   "away": "Santander",
-   "homeCode": "MAL",
-   "awayCode": "SAN",
-   "venue": "Estadio La Rosaleda",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 2,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 12"
-  },
-  {
-   "id": "fd-558532",
-   "utcDate": "2026-11-07T14:00:00Z",
-   "code": "SA",
-   "competition": "Serie A",
-   "stageLabel": "Matchday 11",
-   "home": "Torino",
-   "away": "Lecce",
-   "homeCode": "TOR",
-   "awayCode": "USL",
-   "venue": "Stadio Olimpico di Torino",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-558534",
-   "utcDate": "2026-11-07T14:00:00Z",
-   "code": "SA",
-   "competition": "Serie A",
-   "stageLabel": "Matchday 11",
-   "home": "Cagliari",
-   "away": "Frosinone",
-   "homeCode": "CAG",
-   "awayCode": "FRO",
-   "venue": "Sardegna Arena",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-565848",
-   "utcDate": "2026-11-07T14:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 9",
-   "home": "RB Leipzig",
-   "away": "Augsburg",
-   "homeCode": "RBL",
-   "awayCode": "FCA",
-   "venue": "Red Bull Arena",
-   "status": "FINISHED",
-   "homeGoals": 5,
-   "awayGoals": 2,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 9"
-  },
-  {
-   "id": "fd-565850",
-   "utcDate": "2026-11-07T14:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 9",
-   "home": "Dortmund",
-   "away": "Elversberg",
-   "homeCode": "BVB",
-   "awayCode": "ELV",
-   "venue": "Signal Iduna Park",
-   "status": "FINISHED",
-   "homeGoals": 2,
-   "awayGoals": 1,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 9"
-  },
-  {
-   "id": "fd-565851",
-   "utcDate": "2026-11-07T14:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 9",
-   "home": "Mainz",
-   "away": "Bayern",
-   "homeCode": "M05",
-   "awayCode": "FCB",
-   "venue": "Opel Arena",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 2,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 9"
-  },
-  {
-   "id": "fd-565853",
-   "utcDate": "2026-11-07T14:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 9",
-   "home": "SC Paderborn",
-   "away": "Frankfurt",
-   "homeCode": "SCP",
-   "awayCode": "SGE",
-   "venue": "Benteler-Arena",
-   "status": "FINISHED",
-   "homeGoals": 2,
-   "awayGoals": 2,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 9"
-  },
-  {
-   "id": "fd-560640",
-   "utcDate": "2026-11-07T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 10",
-   "home": "Arsenal",
-   "away": "Hull City",
-   "homeCode": "ARS",
-   "awayCode": "HUL",
-   "venue": "Emirates Stadium",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-560633",
-   "utcDate": "2026-11-07T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 10",
-   "home": "Fulham",
-   "away": "Newcastle",
-   "homeCode": "FUL",
-   "awayCode": "NEW",
-   "venue": "Craven Cottage",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-564745",
-   "utcDate": "2026-11-07T15:15:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 12",
-   "home": "Espanyol",
-   "away": "Deportivo",
-   "homeCode": "ESP",
-   "awayCode": "DEP",
-   "venue": "RCDE Stadium",
-   "status": "FINISHED",
-   "homeGoals": 0,
-   "awayGoals": 0,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 12"
-  },
-  {
-   "id": "fd-558535",
-   "utcDate": "2026-11-07T17:00:00Z",
-   "code": "SA",
-   "competition": "Serie A",
-   "stageLabel": "Matchday 11",
-   "home": "Parma",
-   "away": "Bologna",
-   "homeCode": "PAR",
-   "awayCode": "BOL",
-   "venue": "Stadio Ennio Tardini",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 2,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-564739",
-   "utcDate": "2026-11-07T17:30:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 12",
-   "home": "Osasuna",
-   "away": "Athletic",
-   "homeCode": "OSA",
-   "awayCode": "ATH",
-   "venue": "Estadio El Sadar",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 12"
-  },
-  {
-   "id": "fd-560641",
-   "utcDate": "2026-11-07T17:30:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 10",
-   "home": "Nottingham",
-   "away": "Man City",
-   "homeCode": "NOT",
-   "awayCode": "MCI",
-   "venue": "The City Ground",
-   "status": "FINISHED",
-   "homeGoals": 3,
-   "awayGoals": 1,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-565849",
-   "utcDate": "2026-11-07T17:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 9",
-   "home": "Stuttgart",
-   "away": "Bremen",
-   "homeCode": "VFB",
-   "awayCode": "SVW",
-   "venue": "Mercedes-Benz Arena",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 9"
-  },
-  {
-   "id": "fd-559637",
-   "utcDate": "2026-11-07T18:00:00Z",
-   "code": "FL1",
-   "competition": "Ligue 1",
-   "stageLabel": "Matchday 10",
-   "home": "Auxerre",
-   "away": "Paris FC",
-   "homeCode": "AJA",
-   "awayCode": "PFC",
-   "venue": "Stade de l'Abbé Deschamps",
-   "status": "FINISHED",
-   "homeGoals": 0,
-   "awayGoals": 1,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-558531",
-   "utcDate": "2026-11-07T19:45:00Z",
-   "code": "SA",
-   "competition": "Serie A",
-   "stageLabel": "Matchday 11",
-   "home": "Roma",
-   "away": "Sassuolo",
-   "homeCode": "ROM",
-   "awayCode": "SAS",
-   "venue": "Stadio Olimpico",
-   "status": "FINISHED",
-   "homeGoals": 3,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-564741",
-   "utcDate": "2026-11-07T20:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 12",
-   "home": "Valencia",
-   "away": "Real Madrid",
-   "homeCode": "VAL",
-   "awayCode": "RMA",
-   "venue": "Estadio de Mestalla",
-   "status": "FINISHED",
-   "homeGoals": 0,
-   "awayGoals": 3,
-   "winner": "away",
-   "note": null,
-   "highlight": "madrid",
-   "importance": "Matchday 12"
-  },
-  {
-   "id": "fd-559635",
-   "utcDate": "2026-11-07T20:05:00Z",
-   "code": "FL1",
-   "competition": "Ligue 1",
-   "stageLabel": "Matchday 10",
-   "home": "PSG",
-   "away": "Troyes",
-   "homeCode": "PSG",
-   "awayCode": "ETR",
-   "venue": "Parc des Princes",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
   {
    "id": "fd-558533",
    "utcDate": "2026-11-08T11:30:00Z",
@@ -5826,9 +5465,13 @@
    "homeCode": "VEN",
    "awayCode": "SAS",
    "venue": "Stadio Pierluigi Penzo",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "Relegation fight: 20th vs 17th, 2 points apart."
+   "importance": "Matchday 14"
   },
   {
    "id": "fd-558503",
@@ -5841,9 +5484,13 @@
    "homeCode": "FIO",
    "awayCode": "CAG",
    "venue": "Stadio Artemio Franchi",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "16th (9 pts) vs 12th (16 pts)."
+   "importance": "Matchday 14"
   },
   {
    "id": "fd-564769",
@@ -5856,9 +5503,13 @@
    "homeCode": "SEV",
    "awayCode": "MAL",
    "venue": "Estadio Ramón Sánchez Pizjuán",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 6,
+   "awayGoals": 1,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "5th (22 pts) vs 20th (5 pts)."
+   "importance": "Matchday 15"
   },
   {
    "id": "fd-575413",
@@ -6173,7 +5824,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (9 pts) vs 6th (24 pts)."
+   "importance": "19th (9 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-559602",
@@ -6203,7 +5854,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 5th (22 pts)."
+   "importance": "19th (11 pts) vs 5th (25 pts)."
   },
   {
    "id": "fd-564782",
@@ -6233,7 +5884,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (16 pts) vs 20th (7 pts)."
+   "importance": "12th (16 pts) vs 17th (10 pts)."
   },
   {
    "id": "fd-565884",
@@ -6383,7 +6034,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (13 pts) vs 17th (9 pts)."
+   "importance": "15th (13 pts) vs 18th (9 pts)."
   },
   {
    "id": "fd-564779",
@@ -6713,7 +6364,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 16th, 1 point apart."
+   "importance": "Relegation fight: 20th vs 16th, 4 points apart."
   },
   {
    "id": "fd-564786",
@@ -6938,7 +6589,7 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (22 pts) vs 10th (20 pts)."
+   "importance": "5th (25 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-558480",
@@ -6953,7 +6604,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 17th vs 19th, 1 point apart."
+   "importance": "Relegation fight: 18th vs 20th, 1 point apart."
   },
   {
    "id": "fd-565895",
@@ -7178,7 +6829,7 @@
    "venue": "Stadio Artemio Franchi",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (9 pts) vs 8th (22 pts)."
+   "importance": "16th (12 pts) vs 8th (22 pts)."
   },
   {
    "id": "fd-564795",
@@ -7268,7 +6919,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (7 pts) vs 14th (13 pts)."
+   "importance": "17th (10 pts) vs 14th (13 pts)."
   },
   {
    "id": "fd-565897",
@@ -7343,7 +6994,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (17 pts) vs 18th (9 pts)."
+   "importance": "11th (17 pts) vs 19th (9 pts)."
   },
   {
    "id": "fd-564789",
@@ -7823,7 +7474,7 @@
    "venue": "Stadio Olimpico di Torino",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (15 pts) vs 20th (7 pts)."
+   "importance": "13th (15 pts) vs 17th (10 pts)."
   },
   {
    "id": "fd-558478",
@@ -8093,7 +7744,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (33 pts) vs 17th (9 pts)."
+   "importance": "3rd (33 pts) vs 18th (9 pts)."
   },
   {
    "id": "fd-564806",
@@ -8108,7 +7759,7 @@
    "venue": "Estadio de la Cerámica",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (21 pts) vs 5th (22 pts)."
+   "importance": "7th (21 pts) vs 5th (25 pts)."
   },
   {
    "id": "fd-560728",
@@ -8138,7 +7789,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (9 pts) vs 10th (19 pts)."
+   "importance": "19th (9 pts) vs 10th (19 pts)."
   },
   {
    "id": "fd-558470",
@@ -8243,7 +7894,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (8 pts) vs 9th (19 pts)."
+   "importance": "20th (8 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-564801",
@@ -8363,7 +8014,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (7 pts) vs 2nd (33 pts)."
+   "importance": "17th (10 pts) vs 2nd (33 pts)."
   },
   {
    "id": "fd-560732",
@@ -8438,7 +8089,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (33 pts) vs 16th (9 pts)."
+   "importance": "4th (33 pts) vs 16th (12 pts)."
   },
   {
    "id": "fd-560739",
@@ -8498,7 +8149,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (13 pts) vs 19th (8 pts)."
+   "importance": "15th (13 pts) vs 20th (8 pts)."
   },
   {
    "id": "fd-558466",
@@ -8603,7 +8254,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 17th vs 18th, 0 points apart."
+   "importance": "Relegation fight: 18th vs 19th, 0 points apart."
   },
   {
    "id": "fd-558463",
@@ -8903,7 +8554,7 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (22 pts) vs 16th (13 pts)."
+   "importance": "5th (25 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-564816",
@@ -8963,7 +8614,7 @@
    "venue": "Stadio Artemio Franchi",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (9 pts) vs 15th (13 pts)."
+   "importance": "16th (12 pts) vs 15th (13 pts)."
   },
   {
    "id": "fd-558454",
@@ -8978,7 +8629,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 20th, 1 point apart."
+   "importance": "Relegation fight: 20th vs 17th, 2 points apart."
   },
   {
    "id": "fd-565909",
@@ -9053,7 +8704,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (16 pts) vs 17th (9 pts)."
+   "importance": "12th (16 pts) vs 18th (9 pts)."
   },
   {
    "id": "fd-558450",
@@ -9068,7 +8719,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (9 pts) vs 9th (19 pts)."
+   "importance": "19th (9 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-565914",
@@ -9623,7 +9274,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 5th (22 pts)."
+   "importance": "13th (18 pts) vs 5th (25 pts)."
   },
   {
    "id": "fd-564826",
@@ -9683,7 +9334,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (8 pts) vs 3rd (33 pts)."
+   "importance": "20th (8 pts) vs 3rd (33 pts)."
   },
   {
    "id": "fd-558441",
@@ -9713,7 +9364,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (13 pts) vs 18th (9 pts)."
+   "importance": "15th (13 pts) vs 19th (9 pts)."
   },
   {
    "id": "fd-558443",
@@ -9743,7 +9394,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (9 pts) vs 14th (13 pts)."
+   "importance": "18th (9 pts) vs 14th (13 pts)."
   },
   {
    "id": "fd-558445",
@@ -9758,7 +9409,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (19 pts) vs 16th (9 pts)."
+   "importance": "9th (19 pts) vs 16th (12 pts)."
   },
   {
    "id": "fd-558446",
@@ -9788,7 +9439,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (7 pts) vs 6th (24 pts)."
+   "importance": "17th (10 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-558448",
@@ -10478,7 +10129,7 @@
    "venue": "Estadio de Mestalla",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (16 pts) vs 5th (22 pts)."
+   "importance": "15th (16 pts) vs 5th (25 pts)."
   },
   {
    "id": "fd-564831",
@@ -10628,7 +10279,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (33 pts) vs 20th (7 pts)."
+   "importance": "3rd (33 pts) vs 17th (10 pts)."
   },
   {
    "id": "fd-558432",
@@ -10643,7 +10294,7 @@
    "venue": "Stadio Artemio Franchi",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 17th, 0 points apart."
+   "importance": "Relegation fight: 16th vs 18th, 3 points apart."
   },
   {
    "id": "fd-558433",
@@ -10673,7 +10324,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (33 pts) vs 18th (9 pts)."
+   "importance": "2nd (33 pts) vs 19th (9 pts)."
   },
   {
    "id": "fd-558435",
@@ -10703,7 +10354,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (17 pts) vs 19th (8 pts)."
+   "importance": "11th (17 pts) vs 20th (8 pts)."
   },
   {
    "id": "fd-558437",
@@ -11588,7 +11239,7 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (22 pts) vs 8th (20 pts)."
+   "importance": "5th (25 pts) vs 8th (20 pts)."
   },
   {
    "id": "fd-564846",
@@ -11678,7 +11329,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (9 pts) vs 8th (22 pts)."
+   "importance": "19th (9 pts) vs 8th (22 pts)."
   },
   {
    "id": "fd-558423",
@@ -11693,7 +11344,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (9 pts) vs 5th (29 pts)."
+   "importance": "18th (9 pts) vs 5th (29 pts)."
   },
   {
    "id": "fd-558424",
@@ -11723,7 +11374,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (16 pts) vs 19th (8 pts)."
+   "importance": "12th (16 pts) vs 20th (8 pts)."
   },
   {
    "id": "fd-558426",
@@ -11738,7 +11389,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 16th (9 pts)."
+   "importance": "10th (19 pts) vs 16th (12 pts)."
   },
   {
    "id": "fd-558427",
@@ -11753,7 +11404,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Lazio are top of the table and face the 20th-placed side."
+   "importance": "Lazio are top of the table and face the 17th-placed side."
   },
   {
    "id": "fd-558428",
@@ -11904,6 +11555,411 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "6th (22 pts) vs 19th (11 pts)."
+  },
+  {
+   "id": "fd-565947",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Frankfurt",
+   "away": "Mainz",
+   "homeCode": "SGE",
+   "awayCode": "M05",
+   "venue": "Deutsche Bank Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "7th (19 pts) vs 9th (16 pts)."
+  },
+  {
+   "id": "fd-565948",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "M'gladbach",
+   "away": "Freiburg",
+   "homeCode": "BMG",
+   "awayCode": "SCF",
+   "venue": "Stadion im Borussia-Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "18th (5 pts) vs 4th (24 pts)."
+  },
+  {
+   "id": "fd-565949",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Schalke",
+   "away": "Union Berlin",
+   "homeCode": "S04",
+   "awayCode": "UNB",
+   "venue": "Veltins-Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Relegation fight: 16th vs 17th, 0 points apart."
+  },
+  {
+   "id": "fd-565950",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "HSV",
+   "away": "RB Leipzig",
+   "homeCode": "HSV",
+   "awayCode": "RBL",
+   "venue": "Volksparkstadion",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "11th (16 pts) vs 5th (22 pts)."
+  },
+  {
+   "id": "fd-565951",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Leverkusen",
+   "away": "Augsburg",
+   "homeCode": "B04",
+   "awayCode": "FCA",
+   "venue": "BayArena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "3rd (25 pts) vs 8th (18 pts)."
+  },
+  {
+   "id": "fd-565952",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Bremen",
+   "away": "1. FC Köln",
+   "homeCode": "SVW",
+   "awayCode": "KOE",
+   "venue": "Weserstadion",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "6th (19 pts) vs 13th (13 pts)."
+  },
+  {
+   "id": "fd-565953",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Stuttgart",
+   "away": "Hoffenheim",
+   "homeCode": "VFB",
+   "awayCode": "TSG",
+   "venue": "Mercedes-Benz Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "12th (14 pts) vs 15th (13 pts)."
+  },
+  {
+   "id": "fd-565954",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "Bayern",
+   "away": "Elversberg",
+   "homeCode": "FCB",
+   "awayCode": "ELV",
+   "venue": "Allianz Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "2nd (26 pts) vs 10th (16 pts)."
+  },
+  {
+   "id": "fd-565955",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 20",
+   "home": "SC Paderborn",
+   "away": "Dortmund",
+   "homeCode": "SCP",
+   "awayCode": "BVB",
+   "venue": "Benteler-Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Dortmund are top of the table and face the 13th-placed side."
+  },
+  {
+   "id": "fd-559550",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Troyes",
+   "away": "Lille",
+   "homeCode": "ETR",
+   "awayCode": "LIL",
+   "venue": "Stade de l'Aube",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "16th (11 pts) vs 6th (22 pts)."
+  },
+  {
+   "id": "fd-559551",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "RC Lens",
+   "away": "Angers SCO",
+   "homeCode": "RCL",
+   "awayCode": "ANG",
+   "venue": "Stade Bollaert-Delelis",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "11th (17 pts) vs 17th (8 pts)."
+  },
+  {
+   "id": "fd-559552",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Le Havre",
+   "away": "Toulouse",
+   "homeCode": "HAC",
+   "awayCode": "TOU",
+   "venue": "Stade Océane",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "18th (5 pts) vs 12th (17 pts)."
+  },
+  {
+   "id": "fd-559553",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Lorient",
+   "away": "Le Mans",
+   "homeCode": "FCL",
+   "awayCode": "LMF",
+   "venue": "Stade Yves Allainmat - Le Moustoir",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "10th (19 pts) vs 13th (15 pts)."
+  },
+  {
+   "id": "fd-559554",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Nice",
+   "away": "Brest",
+   "homeCode": "NIC",
+   "awayCode": "BRE",
+   "venue": "Stade de Nice",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "8th (20 pts) vs 7th (21 pts)."
+  },
+  {
+   "id": "fd-559555",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Stade Rennais",
+   "away": "Olympique Lyon",
+   "homeCode": "REN",
+   "awayCode": "LYO",
+   "venue": "Roazhon Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "9th (20 pts) vs 4th (23 pts)."
+  },
+  {
+   "id": "fd-559556",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Strasbourg",
+   "away": "Paris FC",
+   "homeCode": "RC ",
+   "awayCode": "PFC",
+   "venue": "Stade de la Meinau",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "14th (13 pts) vs 3rd (24 pts)."
+  },
+  {
+   "id": "fd-559557",
+   "utcDate": "2027-02-06T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 19",
+   "home": "Auxerre",
+   "away": "Monaco",
+   "homeCode": "AJA",
+   "awayCode": "ASM",
+   "venue": "Stade de l'Abbé Deschamps",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "15th (12 pts) vs 5th (23 pts)."
+  },
+  {
+   "id": "fd-560772",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Arsenal",
+   "away": "Liverpool",
+   "homeCode": "ARS",
+   "awayCode": "LIV",
+   "venue": "Emirates Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Top-four clash: 1st vs 3rd, 6 points apart."
+  },
+  {
+   "id": "fd-560773",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Brighton Hove",
+   "away": "Hull City",
+   "homeCode": "BHA",
+   "awayCode": "HUL",
+   "venue": "The American Express Community Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "4th (24 pts) vs 9th (21 pts)."
+  },
+  {
+   "id": "fd-560774",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Sunderland",
+   "away": "Aston Villa",
+   "homeCode": "SUN",
+   "awayCode": "AVL",
+   "venue": "Stadium of Light",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "18th (12 pts) vs 11th (19 pts)."
+  },
+  {
+   "id": "fd-560775",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Crystal Palace",
+   "away": "Coventry City",
+   "homeCode": "CRY",
+   "awayCode": "COV",
+   "venue": "Selhurst Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "20th (8 pts) vs 14th (15 pts)."
+  },
+  {
+   "id": "fd-560776",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Ipswich Town",
+   "away": "Tottenham",
+   "homeCode": "IPS",
+   "awayCode": "TOT",
+   "venue": "Portman Road Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "17th (12 pts) vs 10th (20 pts)."
+  },
+  {
+   "id": "fd-560777",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Everton",
+   "away": "Newcastle",
+   "homeCode": "EVE",
+   "awayCode": "NEW",
+   "venue": "Goodison Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "13th (18 pts) vs 12th (19 pts)."
+  },
+  {
+   "id": "fd-560778",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Fulham",
+   "away": "Man City",
+   "homeCode": "FUL",
+   "awayCode": "MCI",
+   "venue": "Craven Cottage",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "16th (13 pts) vs 2nd (27 pts)."
+  },
+  {
+   "id": "fd-560779",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Leeds United",
+   "away": "Bournemouth",
+   "homeCode": "LEE",
+   "awayCode": "BOU",
+   "venue": "Elland Road",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "5th (23 pts) vs 8th (22 pts)."
+  },
+  {
+   "id": "fd-560780",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Man United",
+   "away": "Chelsea",
+   "homeCode": "MUN",
+   "awayCode": "CHE",
+   "venue": "Old Trafford",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "19th (11 pts) vs 7th (22 pts)."
+  },
+  {
+   "id": "fd-560781",
+   "utcDate": "2027-02-06T15:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Nottingham",
+   "away": "Brentford",
+   "homeCode": "NOT",
+   "awayCode": "BRE",
+   "venue": "The City Ground",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "15th (14 pts) vs 6th (22 pts)."
   }
  ]
 }
