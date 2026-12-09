@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:08:39.848Z",
+ "updated": "2026-12-09T19:00:39.775Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -311,18 +311,31 @@
     {
      "pos": 4,
      "team": "Como 1907",
-     "played": 5,
+     "played": 6,
      "won": 4,
-     "draw": 0,
+     "draw": 1,
      "lost": 1,
      "gf": 20,
      "ga": 6,
      "gd": 14,
-     "pts": 12,
+     "pts": 13,
      "highlight": null
     },
     {
      "pos": 5,
+     "team": "Real Betis",
+     "played": 6,
+     "won": 4,
+     "draw": 1,
+     "lost": 1,
+     "gf": 10,
+     "ga": 6,
+     "gd": 4,
+     "pts": 13,
+     "highlight": null
+    },
+    {
+     "pos": 6,
      "team": "Liverpool",
      "played": 5,
      "won": 4,
@@ -331,19 +344,6 @@
      "gf": 17,
      "ga": 10,
      "gd": 7,
-     "pts": 12,
-     "highlight": null
-    },
-    {
-     "pos": 6,
-     "team": "Real Betis",
-     "played": 5,
-     "won": 4,
-     "draw": 0,
-     "lost": 1,
-     "gf": 10,
-     "ga": 6,
-     "gd": 4,
      "pts": 12,
      "highlight": null
     },
@@ -531,6 +531,19 @@
     },
     {
      "pos": 21,
+     "team": "Shaktar",
+     "played": 6,
+     "won": 2,
+     "draw": 1,
+     "lost": 3,
+     "gf": 5,
+     "ga": 5,
+     "gd": 0,
+     "pts": 7,
+     "highlight": null
+    },
+    {
+     "pos": 22,
      "team": "Viking",
      "played": 6,
      "won": 2,
@@ -543,7 +556,7 @@
      "highlight": null
     },
     {
-     "pos": 22,
+     "pos": 23,
      "team": "Napoli",
      "played": 6,
      "won": 2,
@@ -556,7 +569,7 @@
      "highlight": null
     },
     {
-     "pos": 23,
+     "pos": 24,
      "team": "RB Leipzig",
      "played": 6,
      "won": 2,
@@ -569,7 +582,7 @@
      "highlight": null
     },
     {
-     "pos": 24,
+     "pos": 25,
      "team": "Bodø/Glimt",
      "played": 5,
      "won": 2,
@@ -582,7 +595,7 @@
      "highlight": null
     },
     {
-     "pos": 25,
+     "pos": 26,
      "team": "Roma",
      "played": 6,
      "won": 1,
@@ -595,7 +608,7 @@
      "highlight": null
     },
     {
-     "pos": 26,
+     "pos": 27,
      "team": "LASK",
      "played": 5,
      "won": 2,
@@ -608,7 +621,7 @@
      "highlight": null
     },
     {
-     "pos": 27,
+     "pos": 28,
      "team": "Porto",
      "played": 5,
      "won": 2,
@@ -618,19 +631,6 @@
      "ga": 7,
      "gd": 0,
      "pts": 6,
-     "highlight": null
-    },
-    {
-     "pos": 28,
-     "team": "Shaktar",
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "gf": 4,
-     "ga": 5,
-     "gd": -1,
-     "pts": 4,
      "highlight": null
     },
     {
@@ -727,13 +727,13 @@
     {
      "pos": 36,
      "team": "Sl. Bratislava",
-     "played": 5,
+     "played": 6,
      "won": 0,
      "draw": 0,
-     "lost": 5,
+     "lost": 6,
      "gf": 1,
-     "ga": 19,
-     "gd": -18,
+     "ga": 20,
+     "gd": -19,
      "pts": 0,
      "highlight": null
     }
@@ -5237,9 +5237,11 @@
    "homeCode": "BET",
    "awayCode": "COM",
    "venue": "Estadio Benito Villamarín",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 0,
+   "awayGoals": 0,
    "highlight": null,
-   "importance": "6th vs 4th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "5th vs 4th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575423",
@@ -5252,9 +5254,11 @@
    "homeCode": "SBA",
    "awayCode": "SHD",
    "venue": "Štadión Tehelné pole",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 0,
+   "awayGoals": 1,
    "highlight": null,
-   "importance": "36th vs 28th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "36th vs 21st in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-564698",
@@ -5267,7 +5271,7 @@
    "homeCode": "RAY",
    "awayCode": "ATH",
    "venue": "Estadio del Rayo Vallecano",
-   "status": "SCHEDULED",
+   "status": "CANCELLED",
    "highlight": null,
    "importance": "13th (18 pts) vs 8th (20 pts)."
   },
@@ -5329,7 +5333,7 @@
    "venue": "Anfield",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th vs 27th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "6th vs 28th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575315",
@@ -5344,7 +5348,7 @@
    "venue": "Stade Bollaert-Delelis",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "35th vs 24th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "35th vs 25th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575317",
@@ -5359,7 +5363,7 @@
    "venue": "Raiffeisen Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "26th vs 18th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "27th vs 18th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575322",
@@ -9169,7 +9173,7 @@
    "venue": "Aspmyra Stadion",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "24th vs 20th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "25th vs 20th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575318",
@@ -9199,7 +9203,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "2nd vs 26th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "2nd vs 27th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575285",
@@ -9214,7 +9218,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th vs 5th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "13th vs 6th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575302",
@@ -9259,7 +9263,7 @@
    "venue": "Olympiako Stadio Spyros Louis",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "32nd vs 25th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "32nd vs 26th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575308",
@@ -9274,7 +9278,7 @@
    "venue": "Estádio Do Dragão",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "27th vs 29th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "28th vs 29th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575321",
@@ -9319,7 +9323,7 @@
    "venue": null,
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "34th vs 22nd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "34th vs 23rd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575284",
@@ -9379,7 +9383,7 @@
    "venue": "Estadio Benito Villamarín",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th vs 7th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "5th vs 7th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575300",
@@ -9409,7 +9413,7 @@
    "venue": "SR-Bank Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "21st vs 31st in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "22nd vs 31st in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575313",
@@ -9424,7 +9428,7 @@
    "venue": "Red Bull Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "23rd vs 28th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "24th vs 21st in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-565929",
@@ -10159,7 +10163,7 @@
    "venue": "Oblasny SportKomplex Metalist",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "28th vs 2nd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "21st vs 2nd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575283",
@@ -10249,7 +10253,7 @@
    "venue": "Anfield",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th vs 35th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "6th vs 35th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575298",
@@ -10279,7 +10283,7 @@
    "venue": "Allianz Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th vs 6th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "16th vs 5th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575301",
@@ -10294,7 +10298,7 @@
    "venue": "Jan Breydelstadion",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th vs 24th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "14th vs 25th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575304",
@@ -10339,7 +10343,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "25th vs 30th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "26th vs 30th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575309",
@@ -10354,7 +10358,7 @@
    "venue": "Raiffeisen Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "26th vs 27th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "27th vs 28th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575310",
@@ -10399,7 +10403,7 @@
    "venue": "Stadion Feijenoord",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "33rd vs 23rd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "33rd vs 24th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-575319",
@@ -10414,7 +10418,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "22nd vs 21st in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
+   "importance": "23rd vs 22nd in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
    "id": "fd-559564",
