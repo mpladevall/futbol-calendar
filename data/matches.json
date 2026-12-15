@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:01:57.757Z",
+ "updated": "2026-12-15T10:52:16.135Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -162,6 +162,19 @@
     },
     {
      "pos": 13,
+     "team": "Espanyol",
+     "played": 16,
+     "won": 4,
+     "draw": 6,
+     "lost": 6,
+     "gf": 17,
+     "ga": 17,
+     "gd": 0,
+     "pts": 18,
+     "highlight": null
+    },
+    {
+     "pos": 14,
      "team": "Rayo Vallecano",
      "played": 16,
      "won": 5,
@@ -171,19 +184,6 @@
      "ga": 30,
      "gd": -12,
      "pts": 18,
-     "highlight": null
-    },
-    {
-     "pos": 14,
-     "team": "Espanyol",
-     "played": 15,
-     "won": 4,
-     "draw": 5,
-     "lost": 6,
-     "gf": 16,
-     "ga": 16,
-     "gd": 0,
-     "pts": 17,
      "highlight": null
     },
     {
@@ -202,14 +202,14 @@
     {
      "pos": 16,
      "team": "Celta",
-     "played": 15,
+     "played": 16,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 6,
-     "gf": 13,
-     "ga": 18,
+     "gf": 14,
+     "ga": 19,
      "gd": -5,
-     "pts": 13,
+     "pts": 14,
      "highlight": null
     },
     {
@@ -809,6 +809,19 @@
     },
     {
      "pos": 6,
+     "team": "Hull City",
+     "played": 15,
+     "won": 6,
+     "draw": 6,
+     "lost": 3,
+     "gf": 21,
+     "ga": 14,
+     "gd": 7,
+     "pts": 24,
+     "highlight": null
+    },
+    {
+     "pos": 7,
      "team": "Leeds United",
      "played": 15,
      "won": 6,
@@ -821,7 +834,7 @@
      "highlight": null
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Chelsea",
      "played": 15,
      "won": 7,
@@ -834,7 +847,7 @@
      "highlight": null
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Aston Villa",
      "played": 15,
      "won": 5,
@@ -847,7 +860,7 @@
      "highlight": null
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Newcastle",
      "played": 15,
      "won": 6,
@@ -860,7 +873,7 @@
      "highlight": null
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Bournemouth",
      "played": 15,
      "won": 6,
@@ -873,28 +886,15 @@
      "highlight": null
     },
     {
-     "pos": 11,
-     "team": "Hull City",
-     "played": 14,
-     "won": 5,
-     "draw": 6,
-     "lost": 3,
-     "gf": 19,
-     "ga": 14,
-     "gd": 5,
-     "pts": 21,
-     "highlight": null
-    },
-    {
      "pos": 12,
      "team": "Tottenham",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "draw": 5,
-     "lost": 4,
+     "lost": 5,
      "gf": 16,
-     "ga": 13,
-     "gd": 3,
+     "ga": 15,
+     "gd": 1,
      "pts": 20,
      "highlight": null
     },
@@ -1327,13 +1327,13 @@
     {
      "pos": 7,
      "team": "Juventus",
-     "played": 14,
+     "played": 15,
      "won": 7,
      "draw": 3,
-     "lost": 4,
-     "gf": 23,
-     "ga": 15,
-     "gd": 8,
+     "lost": 5,
+     "gf": 24,
+     "ga": 17,
+     "gd": 7,
      "pts": 24,
      "highlight": null
     },
@@ -1352,6 +1352,19 @@
     },
     {
      "pos": 9,
+     "team": "Atalanta",
+     "played": 15,
+     "won": 6,
+     "draw": 4,
+     "lost": 5,
+     "gf": 28,
+     "ga": 27,
+     "gd": 1,
+     "pts": 22,
+     "highlight": null
+    },
+    {
+     "pos": 10,
      "team": "Napoli",
      "played": 15,
      "won": 5,
@@ -1364,28 +1377,15 @@
      "highlight": null
     },
     {
-     "pos": 10,
-     "team": "Atalanta",
-     "played": 14,
-     "won": 5,
-     "draw": 4,
-     "lost": 5,
-     "gf": 25,
-     "ga": 27,
-     "gd": -2,
-     "pts": 19,
-     "highlight": null
-    },
-    {
      "pos": 11,
      "team": "Genoa",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "draw": 2,
-     "lost": 7,
+     "lost": 8,
      "gf": 15,
-     "ga": 22,
-     "gd": -7,
+     "ga": 25,
+     "gd": -10,
      "pts": 17,
      "highlight": null
     },
@@ -1418,14 +1418,14 @@
     {
      "pos": 14,
      "team": "Monza",
-     "played": 14,
-     "won": 4,
+     "played": 15,
+     "won": 5,
      "draw": 1,
      "lost": 9,
-     "gf": 22,
-     "ga": 29,
-     "gd": -7,
-     "pts": 13,
+     "gf": 24,
+     "ga": 30,
+     "gd": -6,
+     "pts": 16,
      "highlight": null
     },
     {
@@ -6265,7 +6265,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 11th (17 pts)."
+   "importance": "9th (22 pts) vs 11th (17 pts)."
   },
   {
    "id": "fd-558496",
@@ -6280,7 +6280,7 @@
    "venue": "Allianz Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (24 pts) vs 14th (13 pts)."
+   "importance": "7th (24 pts) vs 14th (16 pts)."
   },
   {
    "id": "fd-564778",
@@ -6295,7 +6295,7 @@
    "venue": "RCDE Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 16th (13 pts)."
+   "importance": "13th (18 pts) vs 16th (14 pts)."
   },
   {
    "id": "fd-560684",
@@ -6310,7 +6310,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (21 pts) vs 12th (20 pts)."
+   "importance": "6th (24 pts) vs 12th (20 pts)."
   },
   {
    "id": "fd-558482",
@@ -6370,7 +6370,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (25 pts) vs 9th (22 pts)."
+   "importance": "5th (25 pts) vs 10th (22 pts)."
   },
   {
    "id": "fd-564797",
@@ -6475,7 +6475,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (24 pts) vs 16th (13 pts)."
+   "importance": "7th (24 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-560696",
@@ -6490,7 +6490,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (28 pts) vs 11th (21 pts)."
+   "importance": "2nd (28 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-560698",
@@ -6505,7 +6505,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (22 pts) vs 15th (15 pts)."
+   "importance": "11th (22 pts) vs 15th (15 pts)."
   },
   {
    "id": "fd-564791",
@@ -6520,7 +6520,7 @@
    "venue": "Estadio de Mestalla",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (17 pts) vs 14th (17 pts)."
+   "importance": "15th (17 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-558479",
@@ -6640,7 +6640,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 20th (5 pts)."
+   "importance": "14th (18 pts) vs 20th (5 pts)."
   },
   {
    "id": "fd-560693",
@@ -6715,7 +6715,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 14th (13 pts)."
+   "importance": "19th (11 pts) vs 14th (16 pts)."
   },
   {
    "id": "fd-565897",
@@ -6745,7 +6745,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (13 pts) vs 3rd (35 pts)."
+   "importance": "16th (14 pts) vs 3rd (35 pts)."
   },
   {
    "id": "fd-560699",
@@ -6850,7 +6850,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 9th (20 pts)."
+   "importance": "9th (22 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-564796",
@@ -6895,7 +6895,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (23 pts) vs 8th (22 pts)."
+   "importance": "8th (23 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-560702",
@@ -6910,7 +6910,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 6th (24 pts)."
+   "importance": "9th (22 pts) vs 7th (24 pts)."
   },
   {
    "id": "fd-560705",
@@ -6955,7 +6955,7 @@
    "venue": "Tottenham Hotspur Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (20 pts) vs 10th (22 pts)."
+   "importance": "12th (20 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560711",
@@ -6985,7 +6985,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (21 pts) vs 4th (26 pts)."
+   "importance": "6th (24 pts) vs 4th (26 pts)."
   },
   {
    "id": "fd-560707",
@@ -7000,7 +7000,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 2nd (28 pts)."
+   "importance": "10th (22 pts) vs 2nd (28 pts)."
   },
   {
    "id": "fd-560706",
@@ -7015,7 +7015,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (15 pts) vs 7th (23 pts)."
+   "importance": "15th (15 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-560703",
@@ -7060,7 +7060,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (21 pts) vs 6th (24 pts)."
+   "importance": "6th (24 pts) vs 7th (24 pts)."
   },
   {
    "id": "fd-560719",
@@ -7135,7 +7135,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 14th (15 pts)."
+   "importance": "10th (22 pts) vs 14th (15 pts)."
   },
   {
    "id": "fd-560717",
@@ -7165,7 +7165,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (11 pts) vs 10th (22 pts)."
+   "importance": "20th (11 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560714",
@@ -7180,7 +7180,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 4th (26 pts)."
+   "importance": "9th (22 pts) vs 4th (26 pts)."
   },
   {
    "id": "fd-560718",
@@ -7195,7 +7195,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (12 pts) vs 7th (23 pts)."
+   "importance": "18th (12 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-560724",
@@ -7210,7 +7210,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (24 pts) vs 13th (18 pts)."
+   "importance": "7th (24 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-558473",
@@ -7255,7 +7255,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 3rd (35 pts)."
+   "importance": "14th (18 pts) vs 3rd (35 pts)."
   },
   {
    "id": "fd-558474",
@@ -7330,7 +7330,7 @@
    "venue": "Stadium of Light",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (13 pts) vs 11th (21 pts)."
+   "importance": "17th (13 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-560727",
@@ -7435,7 +7435,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (22 pts) vs 8th (22 pts)."
+   "importance": "11th (22 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-558475",
@@ -7450,7 +7450,7 @@
    "venue": "Stadio Comunale Brianteo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (13 pts) vs 3rd (34 pts)."
+   "importance": "14th (16 pts) vs 3rd (34 pts)."
   },
   {
    "id": "fd-564805",
@@ -7465,7 +7465,7 @@
    "venue": "RCDE Stadium",
    "status": "SCHEDULED",
    "highlight": "barca",
-   "importance": "Barcelona derby: the city's two clubs meet. Barça are top of the table and face the 14th-placed side."
+   "importance": "Barcelona derby: the city's two clubs meet. Barça are top of the table and face the 13th-placed side."
   },
   {
    "id": "fd-559588",
@@ -7570,7 +7570,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (23 pts) vs 9th (22 pts)."
+   "importance": "8th (23 pts) vs 10th (22 pts)."
   },
   {
    "id": "fd-558469",
@@ -7585,7 +7585,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (9 pts) vs 10th (19 pts)."
+   "importance": "20th (9 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-558470",
@@ -7690,7 +7690,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (11 pts) vs 9th (20 pts)."
+   "importance": "18th (11 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-564801",
@@ -7765,7 +7765,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (13 pts) vs 11th (19 pts)."
+   "importance": "16th (14 pts) vs 11th (19 pts)."
   },
   {
    "id": "fd-564803",
@@ -7795,7 +7795,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (17 pts) vs 14th (13 pts)."
+   "importance": "11th (17 pts) vs 14th (16 pts)."
   },
   {
    "id": "fd-558462",
@@ -7840,7 +7840,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (27 pts) vs 10th (22 pts)."
+   "importance": "3rd (27 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560736",
@@ -7855,7 +7855,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (15 pts) vs 11th (21 pts)."
+   "importance": "14th (15 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-560738",
@@ -7870,7 +7870,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 8th (22 pts)."
+   "importance": "13th (18 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-558464",
@@ -7960,7 +7960,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 5th (32 pts)."
+   "importance": "9th (22 pts) vs 5th (32 pts)."
   },
   {
    "id": "fd-560737",
@@ -7990,7 +7990,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (11 pts) vs 7th (23 pts)."
+   "importance": "20th (11 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-560741",
@@ -8035,7 +8035,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (24 pts) vs 2nd (28 pts)."
+   "importance": "7th (24 pts) vs 2nd (28 pts)."
   },
   {
    "id": "fd-558460",
@@ -8065,7 +8065,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (20 pts) vs 12th (17 pts)."
+   "importance": "10th (20 pts) vs 12th (17 pts)."
   },
   {
    "id": "fd-560734",
@@ -8080,7 +8080,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 9th (22 pts)."
+   "importance": "19th (11 pts) vs 10th (22 pts)."
   },
   {
    "id": "fd-565908",
@@ -8110,7 +8110,7 @@
    "venue": "Stadio Comunale Brianteo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (13 pts) vs 6th (27 pts)."
+   "importance": "14th (16 pts) vs 6th (27 pts)."
   },
   {
    "id": "fd-565902",
@@ -8305,7 +8305,7 @@
    "venue": "Estadio Abanca-Riazor",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (19 pts) vs 13th (18 pts)."
+   "importance": "11th (19 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-564813",
@@ -8350,7 +8350,7 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (26 pts) vs 16th (13 pts)."
+   "importance": "5th (26 pts) vs 16th (14 pts)."
   },
   {
    "id": "fd-564816",
@@ -8365,7 +8365,7 @@
    "venue": "RCDE Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 4th (31 pts)."
+   "importance": "13th (18 pts) vs 4th (31 pts)."
   },
   {
    "id": "fd-564817",
@@ -8470,7 +8470,7 @@
    "venue": "Stadio Olimpico di Torino",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (16 pts) vs 10th (19 pts)."
+   "importance": "13th (16 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-558453",
@@ -8515,7 +8515,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (9 pts) vs 9th (20 pts)."
+   "importance": "20th (9 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-565914",
@@ -8800,7 +8800,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (23 pts) vs 17th (13 pts)."
+   "importance": "8th (23 pts) vs 17th (13 pts)."
   },
   {
    "id": "fd-560749",
@@ -8830,7 +8830,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 11th-placed side."
+   "importance": "Arsenal are top of the table and face the 6th-placed side."
   },
   {
    "id": "fd-560751",
@@ -8845,7 +8845,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 16th (13 pts)."
+   "importance": "10th (22 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-559584",
@@ -8875,7 +8875,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 19th (11 pts)."
+   "importance": "9th (22 pts) vs 19th (11 pts)."
   },
   {
    "id": "fd-565921",
@@ -9025,7 +9025,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (13 pts) vs 14th (17 pts)."
+   "importance": "17th (13 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-564823",
@@ -9040,7 +9040,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (13 pts) vs 15th (17 pts)."
+   "importance": "16th (14 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-564824",
@@ -9070,7 +9070,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 5th (26 pts)."
+   "importance": "14th (18 pts) vs 5th (26 pts)."
   },
   {
    "id": "fd-564826",
@@ -9190,7 +9190,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (12 pts) vs 14th (13 pts)."
+   "importance": "17th (12 pts) vs 14th (16 pts)."
   },
   {
    "id": "fd-558445",
@@ -9205,7 +9205,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (20 pts) vs 16th (12 pts)."
+   "importance": "10th (20 pts) vs 16th (12 pts)."
   },
   {
    "id": "fd-558446",
@@ -9250,7 +9250,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 4th (33 pts)."
+   "importance": "9th (22 pts) vs 4th (33 pts)."
   },
   {
    "id": "fd-560742",
@@ -9265,7 +9265,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (22 pts) vs 18th (12 pts)."
+   "importance": "11th (22 pts) vs 18th (12 pts)."
   },
   {
    "id": "fd-559578",
@@ -9325,7 +9325,7 @@
    "venue": "Tottenham Hotspur Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (20 pts) vs 6th (24 pts)."
+   "importance": "12th (20 pts) vs 7th (24 pts)."
   },
   {
    "id": "fd-565924",
@@ -9745,7 +9745,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (12 pts) vs 11th (21 pts)."
+   "importance": "18th (12 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-560758",
@@ -9760,7 +9760,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (13 pts) vs 8th (22 pts)."
+   "importance": "16th (13 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-559569",
@@ -9790,7 +9790,7 @@
    "venue": "Emirates Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 9th-placed side."
+   "importance": "Arsenal are top of the table and face the 10th-placed side."
   },
   {
    "id": "fd-565930",
@@ -9940,7 +9940,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (12 pts) vs 13th (18 pts)."
+   "importance": "19th (12 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-564832",
@@ -9985,7 +9985,7 @@
    "venue": "Campos de Sport de El Sardinero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (21 pts) vs 16th (13 pts)."
+   "importance": "10th (21 pts) vs 16th (14 pts)."
   },
   {
    "id": "fd-564835",
@@ -10015,7 +10015,7 @@
    "venue": "RCDE Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 8th (24 pts)."
+   "importance": "13th (18 pts) vs 8th (24 pts)."
   },
   {
    "id": "fd-564837",
@@ -10135,7 +10135,7 @@
    "venue": "Stadio Renato Dall'Ara",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 10th (19 pts)."
+   "importance": "8th (22 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-558436",
@@ -10165,7 +10165,7 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (32 pts) vs 9th (20 pts)."
+   "importance": "5th (32 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-558438",
@@ -10225,7 +10225,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (15 pts) vs 10th (22 pts)."
+   "importance": "14th (15 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560761",
@@ -10360,7 +10360,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (24 pts) vs 7th (23 pts)."
+   "importance": "7th (24 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-575281",
@@ -10810,7 +10810,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 3rd (27 pts)."
+   "importance": "10th (22 pts) vs 3rd (27 pts)."
   },
   {
    "id": "fd-560771",
@@ -10825,7 +10825,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 18th (12 pts)."
+   "importance": "9th (22 pts) vs 18th (12 pts)."
   },
   {
    "id": "fd-559565",
@@ -10855,7 +10855,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (23 pts) vs 14th (15 pts)."
+   "importance": "8th (23 pts) vs 14th (15 pts)."
   },
   {
    "id": "fd-559558",
@@ -10945,7 +10945,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "13th (18 pts) vs 2nd (40 pts)."
+   "importance": "14th (18 pts) vs 2nd (40 pts)."
   },
   {
    "id": "fd-564840",
@@ -10960,7 +10960,7 @@
    "venue": "Estadio Wanda Metropolitano",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (35 pts) vs 14th (17 pts)."
+   "importance": "3rd (35 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-564841",
@@ -10975,7 +10975,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 18th, 0 points apart."
+   "importance": "Relegation fight: 16th vs 18th, 1 point apart."
   },
   {
    "id": "fd-564842",
@@ -11095,7 +11095,7 @@
    "venue": "Stadio Comunale Brianteo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (13 pts) vs 4th (33 pts)."
+   "importance": "14th (16 pts) vs 4th (33 pts)."
   },
   {
    "id": "fd-558421",
@@ -11185,7 +11185,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 16th (12 pts)."
+   "importance": "9th (22 pts) vs 16th (12 pts)."
   },
   {
    "id": "fd-558427",
@@ -11215,7 +11215,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (20 pts) vs 2nd (34 pts)."
+   "importance": "10th (20 pts) vs 2nd (34 pts)."
   },
   {
    "id": "fd-560762",
@@ -11245,7 +11245,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (21 pts) vs 20th (11 pts)."
+   "importance": "6th (24 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-560766",
@@ -11260,7 +11260,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (15 pts) vs 6th (24 pts)."
+   "importance": "15th (15 pts) vs 7th (24 pts)."
   },
   {
    "id": "fd-560767",
@@ -11275,7 +11275,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (22 pts) vs 16th (13 pts)."
+   "importance": "11th (22 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-559560",
@@ -11635,7 +11635,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (27 pts) vs 11th (21 pts)."
+   "importance": "3rd (27 pts) vs 6th (24 pts)."
   },
   {
    "id": "fd-560774",
@@ -11650,7 +11650,7 @@
    "venue": "Stadium of Light",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (13 pts) vs 8th (22 pts)."
+   "importance": "17th (13 pts) vs 9th (22 pts)."
   },
   {
    "id": "fd-560775",
@@ -11695,7 +11695,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 9th (22 pts)."
+   "importance": "13th (18 pts) vs 10th (22 pts)."
   },
   {
    "id": "fd-560778",
@@ -11725,7 +11725,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (24 pts) vs 10th (22 pts)."
+   "importance": "7th (24 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560780",
@@ -11740,7 +11740,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 7th (23 pts)."
+   "importance": "19th (11 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-560781",
@@ -11785,7 +11785,7 @@
    "venue": "Estadio de Mendizorroza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (21 pts) vs 16th (13 pts)."
+   "importance": "9th (21 pts) vs 16th (14 pts)."
   },
   {
    "id": "fd-564850",
@@ -11830,7 +11830,7 @@
    "venue": "RCDE Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 13th (18 pts)."
+   "importance": "13th (18 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-564853",
@@ -11920,7 +11920,7 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (32 pts) vs 14th (13 pts)."
+   "importance": "5th (32 pts) vs 14th (16 pts)."
   },
   {
    "id": "fd-558412",
@@ -11935,7 +11935,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (13 pts) vs 9th (20 pts)."
+   "importance": "15th (13 pts) vs 10th (20 pts)."
   },
   {
    "id": "fd-558413",
@@ -11980,7 +11980,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Lazio are top of the table and face the 10th-placed side."
+   "importance": "Lazio are top of the table and face the 9th-placed side."
   },
   {
    "id": "fd-558416",
@@ -12055,7 +12055,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 6th (24 pts)."
+   "importance": "13th (18 pts) vs 7th (24 pts)."
   },
   {
    "id": "fd-560783",
@@ -12085,7 +12085,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (21 pts) vs 17th (13 pts)."
+   "importance": "6th (24 pts) vs 17th (13 pts)."
   },
   {
    "id": "fd-560785",
@@ -12100,7 +12100,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (22 pts) vs 10th (22 pts)."
+   "importance": "9th (22 pts) vs 11th (22 pts)."
   },
   {
    "id": "fd-560786",
@@ -12130,7 +12130,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 7th (23 pts)."
+   "importance": "10th (22 pts) vs 8th (23 pts)."
   },
   {
    "id": "fd-560788",
@@ -12191,6 +12191,276 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "Arsenal are top of the table and face the 18th-placed side."
+  },
+  {
+   "id": "fd-565956",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "1. FC Köln",
+   "away": "HSV",
+   "homeCode": "KOE",
+   "awayCode": "HSV",
+   "venue": "RheinEnergieSTADION",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "11th (16 pts) vs 14th (16 pts)."
+  },
+  {
+   "id": "fd-565957",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Mainz",
+   "away": "M'gladbach",
+   "homeCode": "M05",
+   "awayCode": "BMG",
+   "venue": "Opel Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "12th (16 pts) vs 18th (6 pts)."
+  },
+  {
+   "id": "fd-565958",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Union Berlin",
+   "away": "Bayern",
+   "homeCode": "UNB",
+   "awayCode": "FCB",
+   "venue": "Stadion An der Alten Försterei",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "17th (7 pts) vs 4th (26 pts)."
+  },
+  {
+   "id": "fd-565959",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Elversberg",
+   "away": "Schalke",
+   "homeCode": "ELV",
+   "awayCode": "S04",
+   "venue": "Ursapharm-Arena an der Kaiserlinde",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "8th (19 pts) vs 16th (10 pts)."
+  },
+  {
+   "id": "fd-565960",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Dortmund",
+   "away": "Stuttgart",
+   "homeCode": "BVB",
+   "awayCode": "VFB",
+   "venue": "Signal Iduna Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Dortmund are top of the table and face the 10th-placed side."
+  },
+  {
+   "id": "fd-565961",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Hoffenheim",
+   "away": "SC Paderborn",
+   "homeCode": "TSG",
+   "awayCode": "SCP",
+   "venue": "PreZero Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "13th (16 pts) vs 15th (13 pts)."
+  },
+  {
+   "id": "fd-565962",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Freiburg",
+   "away": "Frankfurt",
+   "homeCode": "SCF",
+   "awayCode": "SGE",
+   "venue": "Schwarzwald-Stadion",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "3rd (27 pts) vs 6th (20 pts)."
+  },
+  {
+   "id": "fd-565963",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "Augsburg",
+   "away": "Bremen",
+   "homeCode": "FCA",
+   "awayCode": "SVW",
+   "venue": "WWK Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "9th (18 pts) vs 7th (19 pts)."
+  },
+  {
+   "id": "fd-565964",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 21",
+   "home": "RB Leipzig",
+   "away": "Leverkusen",
+   "homeCode": "RBL",
+   "awayCode": "B04",
+   "venue": "Red Bull Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "5th (22 pts) vs 2nd (28 pts)."
+  },
+  {
+   "id": "fd-559540",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Brest",
+   "away": "Stade Rennais",
+   "homeCode": "BRE",
+   "awayCode": "REN",
+   "venue": "Stade Francis-Le Blé",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "9th (21 pts) vs 6th (23 pts)."
+  },
+  {
+   "id": "fd-559541",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Paris FC",
+   "away": "Troyes",
+   "homeCode": "PFC",
+   "awayCode": "ETR",
+   "venue": "Stade Sébastien Charléty",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "3rd (24 pts) vs 14th (14 pts)."
+  },
+  {
+   "id": "fd-559542",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Le Mans",
+   "away": "PSG",
+   "homeCode": "LMF",
+   "awayCode": "PSG",
+   "venue": "MMArena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "PSG are top of the table and face the 13th-placed side."
+  },
+  {
+   "id": "fd-559543",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Lorient",
+   "away": "Le Havre",
+   "homeCode": "FCL",
+   "awayCode": "HAC",
+   "venue": "Stade Yves Allainmat - Le Moustoir",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "8th (22 pts) vs 18th (8 pts)."
+  },
+  {
+   "id": "fd-559544",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Auxerre",
+   "away": "Strasbourg",
+   "homeCode": "AJA",
+   "awayCode": "RC ",
+   "venue": "Stade de l'Abbé Deschamps",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Relegation fight: 16th vs 15th, 0 points apart."
+  },
+  {
+   "id": "fd-559545",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Toulouse",
+   "away": "Monaco",
+   "homeCode": "TOU",
+   "awayCode": "ASM",
+   "venue": "Stadium Municipal",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "12th (18 pts) vs 5th (23 pts)."
+  },
+  {
+   "id": "fd-559546",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Marseille",
+   "away": "Angers SCO",
+   "homeCode": "MAR",
+   "awayCode": "ANG",
+   "venue": "Orange Vélodrome",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "2nd (27 pts) vs 17th (11 pts)."
+  },
+  {
+   "id": "fd-559547",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Lille",
+   "away": "Nice",
+   "homeCode": "LIL",
+   "awayCode": "NIC",
+   "venue": "Stade Pierre-Mauroy",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "7th (22 pts) vs 11th (20 pts)."
+  },
+  {
+   "id": "fd-559548",
+   "utcDate": "2027-02-13T00:00:00Z",
+   "code": "FL1",
+   "competition": "Ligue 1",
+   "stageLabel": "Matchday 20",
+   "home": "Olympique Lyon",
+   "away": "RC Lens",
+   "homeCode": "LYO",
+   "awayCode": "RCL",
+   "venue": "Groupama Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "4th (23 pts) vs 10th (20 pts)."
   }
  ]
 }
