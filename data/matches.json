@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:32:09.745Z",
+ "updated": "2026-12-18T11:22:08.393Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -10649,6 +10649,21 @@
    "importance": "25th vs 24th in the league phase. Top 8 go straight to the last 16, 9th to 24th face a play-off."
   },
   {
+   "id": "fd-565939",
+   "utcDate": "2027-01-29T19:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 19",
+   "home": "Augsburg",
+   "away": "Frankfurt",
+   "homeCode": "FCA",
+   "awayCode": "SGE",
+   "venue": "WWK Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "9th (18 pts) vs 6th (20 pts)."
+  },
+  {
    "id": "fd-559564",
    "utcDate": "2027-01-29T19:45:00Z",
    "code": "FL1",
@@ -10664,8 +10679,23 @@
    "importance": "9th (21 pts) vs 15th (13 pts)."
   },
   {
+   "id": "fd-560769",
+   "utcDate": "2027-01-30T12:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 23",
+   "home": "Liverpool",
+   "away": "Everton",
+   "homeCode": "LIV",
+   "awayCode": "EVE",
+   "venue": "Anfield",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Merseyside derby. 4th (26 pts) vs 13th (18 pts)."
+  },
+  {
    "id": "fd-565938",
-   "utcDate": "2027-01-30T00:00:00Z",
+   "utcDate": "2027-01-30T14:30:00Z",
    "code": "BL1",
    "competition": "Bundesliga",
    "stageLabel": "Matchday 19",
@@ -10679,23 +10709,8 @@
    "importance": "8th (19 pts) vs 18th (6 pts)."
   },
   {
-   "id": "fd-565939",
-   "utcDate": "2027-01-30T00:00:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 19",
-   "home": "Augsburg",
-   "away": "Frankfurt",
-   "homeCode": "FCA",
-   "awayCode": "SGE",
-   "venue": "WWK Arena",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "9th (18 pts) vs 6th (20 pts)."
-  },
-  {
    "id": "fd-565940",
-   "utcDate": "2027-01-30T00:00:00Z",
+   "utcDate": "2027-01-30T14:30:00Z",
    "code": "BL1",
    "competition": "Bundesliga",
    "stageLabel": "Matchday 19",
@@ -10710,7 +10725,7 @@
   },
   {
    "id": "fd-565941",
-   "utcDate": "2027-01-30T00:00:00Z",
+   "utcDate": "2027-01-30T14:30:00Z",
    "code": "BL1",
    "competition": "Bundesliga",
    "stageLabel": "Matchday 19",
@@ -10724,38 +10739,8 @@
    "importance": "5th (22 pts) vs 7th (19 pts)."
   },
   {
-   "id": "fd-565942",
-   "utcDate": "2027-01-30T00:00:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 19",
-   "home": "1. FC Köln",
-   "away": "Stuttgart",
-   "homeCode": "KOE",
-   "awayCode": "VFB",
-   "venue": "RheinEnergieSTADION",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "11th (16 pts) vs 10th (17 pts)."
-  },
-  {
-   "id": "fd-565943",
-   "utcDate": "2027-01-30T00:00:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 19",
-   "home": "Union Berlin",
-   "away": "Leverkusen",
-   "homeCode": "UNB",
-   "awayCode": "B04",
-   "venue": "Stadion An der Alten Försterei",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "17th (7 pts) vs 2nd (28 pts)."
-  },
-  {
    "id": "fd-565944",
-   "utcDate": "2027-01-30T00:00:00Z",
+   "utcDate": "2027-01-30T14:30:00Z",
    "code": "BL1",
    "competition": "Bundesliga",
    "stageLabel": "Matchday 19",
@@ -10767,51 +10752,6 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "3rd (27 pts) vs 15th (13 pts)."
-  },
-  {
-   "id": "fd-565945",
-   "utcDate": "2027-01-30T00:00:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 19",
-   "home": "Dortmund",
-   "away": "Hoffenheim",
-   "homeCode": "BVB",
-   "awayCode": "TSG",
-   "venue": "Signal Iduna Park",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "Dortmund are top of the table and face the 13th-placed side."
-  },
-  {
-   "id": "fd-565946",
-   "utcDate": "2027-01-30T00:00:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 19",
-   "home": "Bayern",
-   "away": "Schalke",
-   "homeCode": "FCB",
-   "awayCode": "S04",
-   "venue": "Allianz Arena",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "4th (26 pts) vs 16th (10 pts)."
-  },
-  {
-   "id": "fd-560769",
-   "utcDate": "2027-01-30T12:30:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 23",
-   "home": "Liverpool",
-   "away": "Everton",
-   "homeCode": "LIV",
-   "awayCode": "EVE",
-   "venue": "Anfield",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "Merseyside derby. 4th (26 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-560764",
@@ -10872,6 +10812,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "8th (23 pts) vs 14th (15 pts)."
+  },
+  {
+   "id": "fd-565946",
+   "utcDate": "2027-01-30T17:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 19",
+   "home": "Bayern",
+   "away": "Schalke",
+   "homeCode": "FCB",
+   "awayCode": "S04",
+   "venue": "Allianz Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "4th (26 pts) vs 16th (10 pts)."
   },
   {
    "id": "fd-559558",
@@ -11309,6 +11264,21 @@
    "importance": "6th (23 pts) vs 8th (22 pts)."
   },
   {
+   "id": "fd-565943",
+   "utcDate": "2027-01-31T14:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 19",
+   "home": "Union Berlin",
+   "away": "Leverkusen",
+   "homeCode": "UNB",
+   "awayCode": "B04",
+   "venue": "Stadion An der Alten Försterei",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "17th (7 pts) vs 2nd (28 pts)."
+  },
+  {
    "id": "fd-559562",
    "utcDate": "2027-01-31T16:15:00Z",
    "code": "FL1",
@@ -11337,6 +11307,36 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "1st vs 2nd: a direct title showdown with 6 points between them."
+  },
+  {
+   "id": "fd-565945",
+   "utcDate": "2027-01-31T16:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 19",
+   "home": "Dortmund",
+   "away": "Hoffenheim",
+   "homeCode": "BVB",
+   "awayCode": "TSG",
+   "venue": "Signal Iduna Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Dortmund are top of the table and face the 13th-placed side."
+  },
+  {
+   "id": "fd-565942",
+   "utcDate": "2027-01-31T18:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 19",
+   "home": "1. FC Köln",
+   "away": "Stuttgart",
+   "homeCode": "KOE",
+   "awayCode": "VFB",
+   "venue": "RheinEnergieSTADION",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "11th (16 pts) vs 10th (17 pts)."
   },
   {
    "id": "fd-559559",
