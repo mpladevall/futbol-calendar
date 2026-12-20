@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:00:39.775Z",
+ "updated": "2026-12-20T10:53:18.613Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -6339,9 +6339,13 @@
    "homeCode": "FRO",
    "awayCode": "LAZ",
    "venue": "Stadio Benito Stirpe",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 2,
+   "awayGoals": 6,
+   "winner": "away",
+   "note": null,
    "highlight": null,
-   "importance": "Lazio are top of the table and face the 7th-placed side."
+   "importance": "Matchday 16"
   },
   {
    "id": "fd-565894",
@@ -6373,9 +6377,13 @@
    "homeCode": "USL",
    "awayCode": "INT",
    "venue": "Stadio Comunale Via Del Mare",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 1,
+   "awayGoals": 5,
+   "winner": "away",
+   "note": null,
    "highlight": null,
-   "importance": "16th (13 pts) vs 2nd (37 pts)."
+   "importance": "Matchday 16"
   },
   {
    "id": "fd-560695",
