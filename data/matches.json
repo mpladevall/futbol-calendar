@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:48:53.587Z",
+ "updated": "2026-12-21T01:18:57.233Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -20,14 +20,14 @@
     {
      "pos": 2,
      "team": "Real Madrid",
-     "played": 17,
-     "won": 13,
+     "played": 18,
+     "won": 14,
      "draw": 1,
      "lost": 3,
-     "gf": 44,
+     "gf": 47,
      "ga": 14,
-     "gd": 30,
-     "pts": 40,
+     "gd": 33,
+     "pts": 43,
      "highlight": "madrid"
     },
     {
@@ -112,13 +112,13 @@
      "pos": 9,
      "team": "Alavés",
      "played": 17,
-     "won": 5,
-     "draw": 7,
+     "won": 6,
+     "draw": 6,
      "lost": 5,
-     "gf": 25,
+     "gf": 27,
      "ga": 24,
-     "gd": 1,
-     "pts": 22,
+     "gd": 3,
+     "pts": 24,
      "highlight": null
     },
     {
@@ -163,13 +163,13 @@
     {
      "pos": 13,
      "team": "Deportivo",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "draw": 7,
-     "lost": 5,
+     "lost": 6,
      "gf": 20,
-     "ga": 24,
-     "gd": -4,
+     "ga": 27,
+     "gd": -7,
      "pts": 19,
      "highlight": null
     },
@@ -201,6 +201,19 @@
     },
     {
      "pos": 16,
+     "team": "Getafe",
+     "played": 17,
+     "won": 4,
+     "draw": 4,
+     "lost": 9,
+     "gf": 9,
+     "ga": 26,
+     "gd": -17,
+     "pts": 16,
+     "highlight": null
+    },
+    {
+     "pos": 17,
      "team": "Celta",
      "played": 17,
      "won": 2,
@@ -213,29 +226,16 @@
      "highlight": null
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Levante",
      "played": 17,
      "won": 2,
-     "draw": 8,
-     "lost": 7,
+     "draw": 7,
+     "lost": 8,
      "gf": 22,
-     "ga": 30,
-     "gd": -8,
-     "pts": 14,
-     "highlight": null
-    },
-    {
-     "pos": 18,
-     "team": "Getafe",
-     "played": 17,
-     "won": 3,
-     "draw": 5,
-     "lost": 9,
-     "gf": 8,
-     "ga": 26,
-     "gd": -18,
-     "pts": 14,
+     "ga": 31,
+     "gd": -9,
+     "pts": 13,
      "highlight": null
     },
     {
@@ -243,12 +243,12 @@
      "team": "Elche",
      "played": 17,
      "won": 2,
-     "draw": 7,
-     "lost": 8,
+     "draw": 6,
+     "lost": 9,
      "gf": 17,
-     "ga": 26,
-     "gd": -9,
-     "pts": 13,
+     "ga": 28,
+     "gd": -11,
+     "pts": 12,
      "highlight": null
     },
     {
@@ -750,8 +750,8 @@
      "draw": 4,
      "lost": 1,
      "gf": 28,
-     "ga": 13,
-     "gd": 15,
+     "ga": 14,
+     "gd": 14,
      "pts": 37,
      "highlight": null
     },
@@ -996,9 +996,9 @@
      "won": 2,
      "draw": 5,
      "lost": 9,
-     "gf": 20,
+     "gf": 21,
      "ga": 35,
-     "gd": -15,
+     "gd": -14,
      "pts": 11,
      "highlight": null
     }
@@ -1113,6 +1113,19 @@
     },
     {
      "pos": 9,
+     "team": "Hoffenheim",
+     "played": 14,
+     "won": 6,
+     "draw": 1,
+     "lost": 7,
+     "gf": 25,
+     "ga": 25,
+     "gd": 0,
+     "pts": 19,
+     "highlight": null
+    },
+    {
+     "pos": 9,
      "team": "Bremen",
      "played": 14,
      "won": 5,
@@ -1121,19 +1134,6 @@
      "gf": 25,
      "ga": 25,
      "gd": 0,
-     "pts": 19,
-     "highlight": null
-    },
-    {
-     "pos": 10,
-     "team": "Hoffenheim",
-     "played": 14,
-     "won": 6,
-     "draw": 1,
-     "lost": 7,
-     "gf": 23,
-     "ga": 24,
-     "gd": -1,
      "pts": 19,
      "highlight": null
     },
@@ -1205,14 +1205,14 @@
     {
      "pos": 16,
      "team": "Schalke",
-     "played": 13,
-     "won": 2,
+     "played": 14,
+     "won": 3,
      "draw": 4,
      "lost": 7,
-     "gf": 9,
-     "ga": 21,
-     "gd": -12,
-     "pts": 10,
+     "gf": 11,
+     "ga": 22,
+     "gd": -11,
+     "pts": 13,
      "highlight": null
     },
     {
@@ -1222,22 +1222,22 @@
      "won": 1,
      "draw": 4,
      "lost": 9,
-     "gf": 11,
-     "ga": 35,
-     "gd": -24,
+     "gf": 12,
+     "ga": 37,
+     "gd": -25,
      "pts": 7,
      "highlight": null
     },
     {
      "pos": 18,
      "team": "M'gladbach",
-     "played": 13,
+     "played": 14,
      "won": 1,
      "draw": 3,
-     "lost": 9,
-     "gf": 18,
-     "ga": 34,
-     "gd": -16,
+     "lost": 10,
+     "gf": 19,
+     "ga": 36,
+     "gd": -17,
      "pts": 6,
      "highlight": null
     }
@@ -1353,27 +1353,27 @@
     {
      "pos": 9,
      "team": "Atalanta",
-     "played": 15,
+     "played": 16,
      "won": 6,
-     "draw": 4,
+     "draw": 5,
      "lost": 5,
-     "gf": 28,
-     "ga": 27,
+     "gf": 30,
+     "ga": 29,
      "gd": 1,
-     "pts": 22,
+     "pts": 23,
      "highlight": null
     },
     {
      "pos": 10,
      "team": "Napoli",
-     "played": 15,
+     "played": 16,
      "won": 5,
-     "draw": 5,
+     "draw": 6,
      "lost": 5,
-     "gf": 20,
-     "ga": 16,
+     "gf": 22,
+     "ga": 18,
      "gd": 4,
-     "pts": 20,
+     "pts": 21,
      "highlight": null
     },
     {
@@ -1404,19 +1404,6 @@
     },
     {
      "pos": 13,
-     "team": "Genoa",
-     "played": 16,
-     "won": 5,
-     "draw": 3,
-     "lost": 8,
-     "gf": 15,
-     "ga": 25,
-     "gd": -10,
-     "pts": 18,
-     "highlight": null
-    },
-    {
-     "pos": 14,
      "team": "Cagliari",
      "played": 16,
      "won": 5,
@@ -1425,6 +1412,19 @@
      "gf": 11,
      "ga": 22,
      "gd": -11,
+     "pts": 17,
+     "highlight": null
+    },
+    {
+     "pos": 14,
+     "team": "Genoa",
+     "played": 16,
+     "won": 5,
+     "draw": 2,
+     "lost": 9,
+     "gf": 15,
+     "ga": 27,
+     "gd": -12,
      "pts": 17,
      "highlight": null
     },
@@ -1469,6 +1469,19 @@
     },
     {
      "pos": 18,
+     "team": "Udinese",
+     "played": 16,
+     "won": 3,
+     "draw": 3,
+     "lost": 10,
+     "gf": 18,
+     "ga": 33,
+     "gd": -15,
+     "pts": 12,
+     "highlight": null
+    },
+    {
+     "pos": 19,
      "team": "Venezia FC",
      "played": 16,
      "won": 3,
@@ -1481,7 +1494,7 @@
      "highlight": null
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Parma",
      "played": 16,
      "won": 3,
@@ -1491,19 +1504,6 @@
      "ga": 30,
      "gd": -18,
      "pts": 11,
-     "highlight": null
-    },
-    {
-     "pos": 20,
-     "team": "Udinese",
-     "played": 16,
-     "won": 2,
-     "draw": 4,
-     "lost": 10,
-     "gf": 16,
-     "ga": 33,
-     "gd": -17,
-     "pts": 10,
      "highlight": null
     }
    ]
@@ -1749,63 +1749,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd-565859",
-   "utcDate": "2026-11-20T19:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 10",
-   "home": "Bayern",
-   "away": "1. FC Köln",
-   "homeCode": "FCB",
-   "awayCode": "KOE",
-   "venue": "Allianz Arena",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 10"
-  },
-  {
-   "id": "fd-559622",
-   "utcDate": "2026-11-20T19:45:00Z",
-   "code": "FL1",
-   "competition": "Ligue 1",
-   "stageLabel": "Matchday 11",
-   "home": "Troyes",
-   "away": "Le Havre",
-   "homeCode": "ETR",
-   "awayCode": "HAC",
-   "venue": "Stade de l'Aube",
-   "status": "FINISHED",
-   "homeGoals": 3,
-   "awayGoals": 1,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-564748",
-   "utcDate": "2026-11-20T20:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 13",
-   "home": "Athletic",
-   "away": "Espanyol",
-   "homeCode": "ATH",
-   "awayCode": "ESP",
-   "venue": "San Mamés",
-   "status": "FINISHED",
-   "homeGoals": 0,
-   "awayGoals": 1,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 13"
-  },
   {
    "id": "fd-560643",
    "utcDate": "2026-11-21T12:30:00Z",
@@ -6890,11 +6833,13 @@
    "homeCode": "ARS",
    "awayCode": "MUN",
    "venue": "Emirates Stadium",
-   "status": "LIVE",
+   "status": "FINISHED",
    "homeGoals": 3,
-   "awayGoals": 1,
+   "awayGoals": 2,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 20th-placed side."
+   "importance": "Matchday 16"
   },
   {
    "id": "fd-565900",
@@ -6907,11 +6852,13 @@
    "homeCode": "UNB",
    "awayCode": "TSG",
    "venue": "Stadion An der Alten Försterei",
-   "status": "LIVE",
-   "homeGoals": 0,
-   "awayGoals": 3,
+   "status": "FINISHED",
+   "homeGoals": 1,
+   "awayGoals": 5,
+   "winner": "away",
+   "note": null,
    "highlight": null,
-   "importance": "17th (7 pts) vs 10th (19 pts)."
+   "importance": "Matchday 14"
   },
   {
    "id": "fd-558485",
@@ -6924,11 +6871,13 @@
    "homeCode": "GEN",
    "awayCode": "UDI",
    "venue": "Stadio Comunale Luigi Ferraris",
-   "status": "LIVE",
+   "status": "FINISHED",
    "homeGoals": 0,
-   "awayGoals": 0,
+   "awayGoals": 2,
+   "winner": "away",
+   "note": null,
    "highlight": null,
-   "importance": "13th (18 pts) vs 20th (10 pts)."
+   "importance": "Matchday 16"
   },
   {
    "id": "fd-564789",
@@ -6941,11 +6890,13 @@
    "homeCode": "GET",
    "awayCode": "LEV",
    "venue": "Coliseum Alfonso Pérez",
-   "status": "LIVE",
-   "homeGoals": 0,
+   "status": "FINISHED",
+   "homeGoals": 1,
    "awayGoals": 0,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "Relegation fight: 18th vs 17th, 0 points apart."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-564790",
@@ -6958,11 +6909,13 @@
    "homeCode": "ALA",
    "awayCode": "ELC",
    "venue": "Estadio de Mendizorroza",
-   "status": "LIVE",
-   "homeGoals": 0,
+   "status": "FINISHED",
+   "homeGoals": 2,
    "awayGoals": 0,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "9th (22 pts) vs 19th (13 pts)."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-565893",
@@ -6975,9 +6928,13 @@
    "homeCode": "S04",
    "awayCode": "BMG",
    "venue": "Veltins-Arena",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "home",
+   "note": null,
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 18th, 4 points apart."
+   "importance": "Matchday 14"
   },
   {
    "id": "fd-558483",
@@ -6990,9 +6947,13 @@
    "homeCode": "ATA",
    "awayCode": "NAP",
    "venue": "Stadio Atleti Azzurri d'Italia",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "winner": "draw",
+   "note": null,
    "highlight": null,
-   "importance": "9th (22 pts) vs 10th (20 pts)."
+   "importance": "Matchday 16"
   },
   {
    "id": "fd-564796",
@@ -7005,9 +6966,13 @@
    "homeCode": "DEP",
    "awayCode": "RMA",
    "venue": "Estadio Abanca-Riazor",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "winner": "away",
+   "note": null,
    "highlight": "madrid",
-   "importance": "13th (19 pts) vs 2nd (40 pts)."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-564788",
@@ -7367,7 +7332,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 13th (18 pts)."
+   "importance": "13th (17 pts) vs 14th (17 pts)."
   },
   {
    "id": "fd-560730",
@@ -7412,7 +7377,7 @@
    "venue": "Stadio Olimpico di Torino",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (19 pts) vs 18th (11 pts)."
+   "importance": "11th (19 pts) vs 19th (11 pts)."
   },
   {
    "id": "fd-558478",
@@ -7517,7 +7482,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 15th (17 pts)."
+   "importance": "18th (13 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-559587",
@@ -7727,7 +7692,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (10 pts) vs 9th (22 pts)."
+   "importance": "18th (12 pts) vs 9th (23 pts)."
   },
   {
    "id": "fd-558470",
@@ -7772,7 +7737,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "2nd (40 pts) vs 18th (14 pts)."
+   "importance": "2nd (43 pts) vs 16th (16 pts)."
   },
   {
    "id": "fd-559591",
@@ -7832,7 +7797,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 10th (20 pts)."
+   "importance": "20th (11 pts) vs 10th (21 pts)."
   },
   {
    "id": "fd-564801",
@@ -7862,7 +7827,7 @@
    "venue": "Estadio La Rosaleda",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 20th vs 19th, 8 points apart."
+   "importance": "Relegation fight: 20th vs 19th, 7 points apart."
   },
   {
    "id": "fd-558477",
@@ -7907,7 +7872,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (14 pts) vs 13th (19 pts)."
+   "importance": "17th (14 pts) vs 13th (19 pts)."
   },
   {
    "id": "fd-564803",
@@ -7922,7 +7887,7 @@
    "venue": "Estadio Benito Villamarín",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (31 pts) vs 9th (22 pts)."
+   "importance": "4th (31 pts) vs 9th (24 pts)."
   },
   {
    "id": "fd-558461",
@@ -7937,7 +7902,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 12th (19 pts)."
+   "importance": "14th (17 pts) vs 12th (19 pts)."
   },
   {
    "id": "fd-558462",
@@ -7952,7 +7917,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (11 pts) vs 4th (33 pts)."
+   "importance": "19th (11 pts) vs 4th (33 pts)."
   },
   {
    "id": "fd-560732",
@@ -8087,7 +8052,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 19th, 2 points apart."
+   "importance": "Relegation fight: 16th vs 20th, 2 points apart."
   },
   {
    "id": "fd-558466",
@@ -8102,7 +8067,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 5th (33 pts)."
+   "importance": "9th (23 pts) vs 5th (33 pts)."
   },
   {
    "id": "fd-560737",
@@ -8192,7 +8157,7 @@
    "venue": "Mapei Stadium - Città del Tricolore",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (15 pts) vs 20th (10 pts)."
+   "importance": "15th (15 pts) vs 18th (12 pts)."
   },
   {
    "id": "fd-558463",
@@ -8207,7 +8172,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (20 pts) vs 14th (17 pts)."
+   "importance": "10th (21 pts) vs 13th (17 pts)."
   },
   {
    "id": "fd-560734",
@@ -8252,7 +8217,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 18th, 1 point apart."
+   "importance": "Relegation fight: 19th vs 16th, 4 points apart."
   },
   {
    "id": "fd-564813",
@@ -8327,7 +8292,7 @@
    "venue": "Deutsche Bank Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (20 pts) vs 16th (10 pts)."
+   "importance": "8th (20 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-565906",
@@ -8342,7 +8307,7 @@
    "venue": "PreZero Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 7th (20 pts)."
+   "importance": "9th (19 pts) vs 7th (20 pts)."
   },
   {
    "id": "fd-565910",
@@ -8432,7 +8397,7 @@
    "venue": "Stadio Renato Dall'Ara",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (25 pts) vs 13th (18 pts)."
+   "importance": "8th (25 pts) vs 14th (17 pts)."
   },
   {
    "id": "fd-564810",
@@ -8447,7 +8412,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "2nd (40 pts) vs 17th (14 pts)."
+   "importance": "2nd (43 pts) vs 18th (13 pts)."
   },
   {
    "id": "fd-558457",
@@ -8477,7 +8442,7 @@
    "venue": "Estadio de Mendizorroza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 7th (25 pts)."
+   "importance": "9th (24 pts) vs 7th (25 pts)."
   },
   {
    "id": "fd-558449",
@@ -8507,7 +8472,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 18th, 0 points apart."
+   "importance": "Relegation fight: 20th vs 19th, 0 points apart."
   },
   {
    "id": "fd-565909",
@@ -8567,7 +8532,7 @@
    "venue": "Stadio Olimpico di Torino",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (19 pts) vs 9th (22 pts)."
+   "importance": "11th (19 pts) vs 9th (23 pts)."
   },
   {
    "id": "fd-564808",
@@ -8627,7 +8592,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 15th (15 pts)."
+   "importance": "13th (17 pts) vs 15th (15 pts)."
   },
   {
    "id": "fd-558450",
@@ -8642,7 +8607,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (10 pts) vs 10th (20 pts)."
+   "importance": "18th (12 pts) vs 10th (21 pts)."
   },
   {
    "id": "fd-564815",
@@ -8657,7 +8622,7 @@
    "venue": "Estadio Ramón Sánchez Pizjuán",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (29 pts) vs 16th (14 pts)."
+   "importance": "5th (29 pts) vs 17th (14 pts)."
   },
   {
    "id": "fd-565914",
@@ -8687,7 +8652,7 @@
    "venue": "Opel Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (17 pts) vs 10th (19 pts)."
+   "importance": "12th (17 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-565917",
@@ -8792,7 +8757,7 @@
    "venue": "Veltins-Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (10 pts) vs 9th (19 pts)."
+   "importance": "16th (13 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-558440",
@@ -8807,7 +8772,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 2nd (37 pts)."
+   "importance": "20th (11 pts) vs 2nd (37 pts)."
   },
   {
    "id": "fd-565925",
@@ -8837,7 +8802,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 4th (33 pts)."
+   "importance": "9th (23 pts) vs 4th (33 pts)."
   },
   {
    "id": "fd-559576",
@@ -8882,7 +8847,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 5th (33 pts)."
+   "importance": "13th (17 pts) vs 5th (33 pts)."
   },
   {
    "id": "fd-565922",
@@ -8912,7 +8877,7 @@
    "venue": "PreZero Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 5th (25 pts)."
+   "importance": "9th (19 pts) vs 5th (25 pts)."
   },
   {
    "id": "fd-565926",
@@ -9107,7 +9072,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (20 pts) vs 17th (12 pts)."
+   "importance": "10th (21 pts) vs 17th (12 pts)."
   },
   {
    "id": "fd-559579",
@@ -9182,7 +9147,7 @@
    "venue": "Estadio La Rosaleda",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "20th (5 pts) vs 2nd (40 pts)."
+   "importance": "20th (5 pts) vs 2nd (43 pts)."
   },
   {
    "id": "fd-564819",
@@ -9212,7 +9177,7 @@
    "venue": "Estadio de la Cerámica",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 9th (22 pts)."
+   "importance": "6th (27 pts) vs 9th (24 pts)."
   },
   {
    "id": "fd-564821",
@@ -9242,7 +9207,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 10th (21 pts)."
+   "importance": "18th (13 pts) vs 10th (21 pts)."
   },
   {
    "id": "fd-564823",
@@ -9257,7 +9222,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (14 pts) vs 15th (17 pts)."
+   "importance": "17th (14 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-564824",
@@ -9272,7 +9237,7 @@
    "venue": "Coliseum Alfonso Pérez",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (14 pts) vs 8th (24 pts)."
+   "importance": "16th (16 pts) vs 8th (24 pts)."
   },
   {
    "id": "fd-564825",
@@ -9332,7 +9297,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 20th, 3 points apart."
+   "importance": "Relegation fight: 16th vs 18th, 1 point apart."
   },
   {
    "id": "fd-560742",
@@ -9467,7 +9432,7 @@
    "venue": "Allianz Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 13th (18 pts)."
+   "importance": "6th (27 pts) vs 14th (17 pts)."
   },
   {
    "id": "fd-559577",
@@ -9497,7 +9462,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (11 pts) vs 7th (27 pts)."
+   "importance": "19th (11 pts) vs 7th (27 pts)."
   },
   {
    "id": "fd-560745",
@@ -9812,7 +9777,7 @@
    "venue": "Stadio Renato Dall'Ara",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (25 pts) vs 9th (22 pts)."
+   "importance": "8th (25 pts) vs 9th (23 pts)."
   },
   {
    "id": "fd-559572",
@@ -9857,7 +9822,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 19th (11 pts)."
+   "importance": "14th (17 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-565931",
@@ -9887,7 +9852,7 @@
    "venue": "Veltins-Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (10 pts) vs 6th (21 pts)."
+   "importance": "16th (13 pts) vs 6th (21 pts)."
   },
   {
    "id": "fd-565934",
@@ -9977,7 +9942,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (37 pts) vs 18th (11 pts)."
+   "importance": "2nd (37 pts) vs 19th (11 pts)."
   },
   {
    "id": "fd-560756",
@@ -10022,7 +9987,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (33 pts) vs 20th (10 pts)."
+   "importance": "4th (33 pts) vs 18th (12 pts)."
   },
   {
    "id": "fd-559570",
@@ -10112,7 +10077,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "Top-four clash: 2nd vs 4th, 9 points apart."
+   "importance": "Top-four clash: 2nd vs 4th, 12 points apart."
   },
   {
    "id": "fd-564829",
@@ -10127,7 +10092,7 @@
    "venue": "Coliseum Alfonso Pérez",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (14 pts) vs 14th (19 pts)."
+   "importance": "16th (16 pts) vs 14th (19 pts)."
   },
   {
    "id": "fd-564830",
@@ -10157,7 +10122,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 11th (21 pts)."
+   "importance": "19th (12 pts) vs 11th (21 pts)."
   },
   {
    "id": "fd-564832",
@@ -10202,7 +10167,7 @@
    "venue": "Campos de Sport de El Sardinero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (21 pts) vs 16th (14 pts)."
+   "importance": "12th (21 pts) vs 17th (14 pts)."
   },
   {
    "id": "fd-564835",
@@ -10217,7 +10182,7 @@
    "venue": "San Mamés",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (24 pts) vs 17th (14 pts)."
+   "importance": "8th (24 pts) vs 18th (13 pts)."
   },
   {
    "id": "fd-564836",
@@ -10337,7 +10302,7 @@
    "venue": "Stadio Giuseppe Sinigaglia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (33 pts) vs 10th (20 pts)."
+   "importance": "5th (33 pts) vs 10th (21 pts)."
   },
   {
    "id": "fd-559567",
@@ -10442,7 +10407,7 @@
    "venue": "PreZero Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 11th (17 pts)."
+   "importance": "9th (19 pts) vs 11th (17 pts)."
   },
   {
    "id": "fd-558430",
@@ -10457,7 +10422,7 @@
    "venue": "Allianz Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 14th (17 pts)."
+   "importance": "6th (27 pts) vs 13th (17 pts)."
   },
   {
    "id": "fd-559568",
@@ -10952,7 +10917,7 @@
    "venue": "Allianz Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (29 pts) vs 16th (10 pts)."
+   "importance": "4th (29 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-559558",
@@ -11027,7 +10992,7 @@
    "venue": "Estadio Benito Villamarín",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (31 pts) vs 19th (13 pts)."
+   "importance": "4th (31 pts) vs 19th (12 pts)."
   },
   {
    "id": "fd-564839",
@@ -11042,7 +11007,7 @@
    "venue": "Estadio del Rayo Vallecano",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "11th (21 pts) vs 2nd (40 pts)."
+   "importance": "11th (21 pts) vs 2nd (43 pts)."
   },
   {
    "id": "fd-564840",
@@ -11072,7 +11037,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 18th, 0 points apart."
+   "importance": "Relegation fight: 17th vs 16th, 2 points apart."
   },
   {
    "id": "fd-564842",
@@ -11102,7 +11067,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 7th (25 pts)."
+   "importance": "18th (13 pts) vs 7th (25 pts)."
   },
   {
    "id": "fd-564844",
@@ -11162,7 +11127,7 @@
    "venue": "Estadio La Rosaleda",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (5 pts) vs 9th (22 pts)."
+   "importance": "20th (5 pts) vs 9th (24 pts)."
   },
   {
    "id": "fd-558419",
@@ -11222,7 +11187,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (10 pts) vs 8th (25 pts)."
+   "importance": "18th (12 pts) vs 8th (25 pts)."
   },
   {
    "id": "fd-558423",
@@ -11252,7 +11217,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 16th (13 pts)."
+   "importance": "14th (17 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-558425",
@@ -11267,7 +11232,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 19th (11 pts)."
+   "importance": "13th (17 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-558426",
@@ -11282,7 +11247,7 @@
    "venue": "Stadio Atleti Azzurri d'Italia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 17th (12 pts)."
+   "importance": "9th (23 pts) vs 17th (12 pts)."
   },
   {
    "id": "fd-558427",
@@ -11297,7 +11262,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Lazio are top of the table and face the 18th-placed side."
+   "importance": "Lazio are top of the table and face the 19th-placed side."
   },
   {
    "id": "fd-558428",
@@ -11312,7 +11277,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (20 pts) vs 2nd (37 pts)."
+   "importance": "10th (21 pts) vs 2nd (37 pts)."
   },
   {
    "id": "fd-560762",
@@ -11447,7 +11412,7 @@
    "venue": "Signal Iduna Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (30 pts) vs 10th (19 pts)."
+   "importance": "3rd (30 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-565942",
@@ -11672,7 +11637,7 @@
    "venue": "Veltins-Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 16th vs 17th, 3 points apart."
+   "importance": "Relegation fight: 16th vs 17th, 6 points apart."
   },
   {
    "id": "fd-565951",
@@ -11702,7 +11667,7 @@
    "venue": "Mercedes-Benz Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (17 pts) vs 10th (19 pts)."
+   "importance": "13th (17 pts) vs 9th (19 pts)."
   },
   {
    "id": "fd-560772",
@@ -11897,7 +11862,7 @@
    "venue": "Estadio de Mendizorroza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (22 pts) vs 16th (14 pts)."
+   "importance": "9th (24 pts) vs 17th (14 pts)."
   },
   {
    "id": "fd-564850",
@@ -11927,7 +11892,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 17th, 1 point apart."
+   "importance": "Relegation fight: 19th vs 18th, 1 point apart."
   },
   {
    "id": "fd-564852",
@@ -11957,7 +11922,7 @@
    "venue": "Coliseum Alfonso Pérez",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (14 pts) vs 6th (27 pts)."
+   "importance": "16th (16 pts) vs 6th (27 pts)."
   },
   {
    "id": "fd-564854",
@@ -12017,7 +11982,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (37 pts) vs 14th (17 pts)."
+   "importance": "2nd (37 pts) vs 13th (17 pts)."
   },
   {
    "id": "fd-558411",
@@ -12047,7 +12012,7 @@
    "venue": "Stadio Comunale Via Del Mare",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (13 pts) vs 10th (20 pts)."
+   "importance": "16th (13 pts) vs 10th (21 pts)."
   },
   {
    "id": "fd-558413",
@@ -12062,7 +12027,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (11 pts) vs 13th (18 pts)."
+   "importance": "19th (11 pts) vs 14th (17 pts)."
   },
   {
    "id": "fd-558414",
@@ -12107,7 +12072,7 @@
    "venue": "Stadio Ennio Tardini",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 7th (27 pts)."
+   "importance": "20th (11 pts) vs 7th (27 pts)."
   },
   {
    "id": "fd-558417",
@@ -12137,7 +12102,7 @@
    "venue": "Stadio Artemio Franchi",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 17th vs 20th, 2 points apart."
+   "importance": "Relegation fight: 17th vs 18th, 0 points apart."
   },
   {
    "id": "fd-565954",
@@ -12347,7 +12312,7 @@
    "venue": "Ursapharm-Arena an der Kaiserlinde",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (20 pts) vs 16th (10 pts)."
+   "importance": "7th (20 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-559540",
@@ -12542,7 +12507,7 @@
    "venue": "PreZero Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (19 pts) vs 15th (13 pts)."
+   "importance": "9th (19 pts) vs 15th (13 pts)."
   },
   {
    "id": "fd-565964",
@@ -12617,7 +12582,7 @@
    "venue": "Estadio de Balaídos",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (14 pts) vs 11th (21 pts)."
+   "importance": "17th (14 pts) vs 11th (21 pts)."
   },
   {
    "id": "fd-564861",
@@ -12662,7 +12627,7 @@
    "venue": "Estadio Manuel Martínez Valero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 13th (19 pts)."
+   "importance": "19th (12 pts) vs 13th (19 pts)."
   },
   {
    "id": "fd-564864",
@@ -12677,7 +12642,7 @@
    "venue": "Estadio de Mestalla",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (17 pts) vs 9th (22 pts)."
+   "importance": "15th (17 pts) vs 9th (24 pts)."
   },
   {
    "id": "fd-564865",
@@ -12692,7 +12657,7 @@
    "venue": "Estadio Ciudad de Valencia",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 17th vs 20th, 9 points apart."
+   "importance": "Relegation fight: 18th vs 20th, 8 points apart."
   },
   {
    "id": "fd-564866",
@@ -12707,7 +12672,7 @@
    "venue": "Campos de Sport de El Sardinero",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (21 pts) vs 18th (14 pts)."
+   "importance": "12th (21 pts) vs 16th (16 pts)."
   },
   {
    "id": "fd-564867",
@@ -12722,7 +12687,7 @@
    "venue": "Estadio Santiago Bernabéu",
    "status": "SCHEDULED",
    "highlight": "madrid",
-   "importance": "2nd (40 pts) vs 8th (24 pts)."
+   "importance": "2nd (43 pts) vs 8th (24 pts)."
   },
   {
    "id": "fd-558399",
@@ -12737,7 +12702,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (20 pts) vs 6th (27 pts)."
+   "importance": "10th (21 pts) vs 6th (27 pts)."
   },
   {
    "id": "fd-558400",
@@ -12812,7 +12777,7 @@
    "venue": "Stadio Olimpico",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (33 pts) vs 19th (11 pts)."
+   "importance": "4th (33 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-558405",
@@ -12827,7 +12792,7 @@
    "venue": "Dacia Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 20th vs 18th, 1 point apart."
+   "importance": "Relegation fight: 18th vs 19th, 1 point apart."
   },
   {
    "id": "fd-558406",
@@ -12842,7 +12807,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (18 pts) vs 9th (22 pts)."
+   "importance": "14th (17 pts) vs 9th (23 pts)."
   },
   {
    "id": "fd-558407",
@@ -12857,7 +12822,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Lazio are top of the table and face the 14th-placed side."
+   "importance": "Lazio are top of the table and face the 13th-placed side."
   },
   {
    "id": "fd-558408",
@@ -12903,6 +12868,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "2nd (30 pts) vs 8th (20 pts)."
+  },
+  {
+   "id": "fd-565965",
+   "utcDate": "2027-02-19T19:30:00Z",
+   "code": "BL1",
+   "competition": "Bundesliga",
+   "stageLabel": "Matchday 22",
+   "home": "Schalke",
+   "away": "Freiburg",
+   "homeCode": "S04",
+   "awayCode": "SCF",
+   "venue": "Veltins-Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "16th (13 pts) vs 2nd (30 pts)."
   }
  ]
 }
