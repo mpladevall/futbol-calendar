@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:22:25.770Z",
+ "updated": "2026-12-23T19:38:45.189Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -9020,19 +9020,19 @@
    "importance": "16th (13 pts) vs 11th (19 pts)."
   },
   {
-   "id": "fd-558436",
+   "id": "fd-558432",
    "utcDate": "2027-01-23T14:00:00Z",
    "code": "SA",
    "competition": "Serie A",
    "stageLabel": "Matchday 21",
-   "home": "Genoa",
-   "away": "Parma",
-   "homeCode": "GEN",
-   "awayCode": "PAR",
-   "venue": "Stadio Comunale Luigi Ferraris",
+   "home": "Fiorentina",
+   "away": "Sassuolo",
+   "homeCode": "FIO",
+   "awayCode": "SAS",
+   "venue": "Stadio Artemio Franchi",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 20th (11 pts)."
+   "importance": "17th (12 pts) vs 15th (15 pts)."
   },
   {
    "id": "fd-565931",
@@ -9425,19 +9425,19 @@
    "importance": "13th (19 pts) vs 3rd (38 pts)."
   },
   {
-   "id": "fd-558432",
+   "id": "fd-558436",
    "utcDate": "2027-01-24T11:30:00Z",
    "code": "SA",
    "competition": "Serie A",
    "stageLabel": "Matchday 21",
-   "home": "Fiorentina",
-   "away": "Sassuolo",
-   "homeCode": "FIO",
-   "awayCode": "SAS",
-   "venue": "Stadio Artemio Franchi",
+   "home": "Genoa",
+   "away": "Parma",
+   "homeCode": "GEN",
+   "awayCode": "PAR",
+   "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (12 pts) vs 15th (15 pts)."
+   "importance": "14th (17 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-560753",
@@ -10685,6 +10685,21 @@
    "importance": "9th (19 pts) vs 11th (17 pts)."
   },
   {
+   "id": "fd-560779",
+   "utcDate": "2027-02-05T20:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Leeds United",
+   "away": "Bournemouth",
+   "homeCode": "LEE",
+   "awayCode": "BOU",
+   "venue": "Elland Road",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "5th (27 pts) vs 11th (23 pts)."
+  },
+  {
    "id": "fd-559550",
    "utcDate": "2027-02-06T00:00:00Z",
    "code": "FL1",
@@ -10805,6 +10820,21 @@
    "importance": "16th (13 pts) vs 5th (23 pts)."
   },
   {
+   "id": "fd-560776",
+   "utcDate": "2027-02-06T12:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Ipswich Town",
+   "away": "Tottenham",
+   "homeCode": "IPS",
+   "awayCode": "TOT",
+   "venue": "Portman Road Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "19th (12 pts) vs 12th (20 pts)."
+  },
+  {
    "id": "fd-565947",
    "utcDate": "2027-02-06T14:30:00Z",
    "code": "BL1",
@@ -10880,21 +10910,6 @@
    "importance": "13th (17 pts) vs 9th (19 pts)."
   },
   {
-   "id": "fd-560772",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Arsenal",
-   "away": "Liverpool",
-   "homeCode": "ARS",
-   "awayCode": "LIV",
-   "venue": "Emirates Stadium",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "Top-four clash: 1st vs 4th, 8 points apart."
-  },
-  {
    "id": "fd-560773",
    "utcDate": "2027-02-06T15:00:00Z",
    "code": "PL",
@@ -10940,81 +10955,6 @@
    "importance": "18th (12 pts) vs 15th (16 pts)."
   },
   {
-   "id": "fd-560776",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Ipswich Town",
-   "away": "Tottenham",
-   "homeCode": "IPS",
-   "awayCode": "TOT",
-   "venue": "Portman Road Stadium",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "19th (12 pts) vs 12th (20 pts)."
-  },
-  {
-   "id": "fd-560777",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Everton",
-   "away": "Newcastle",
-   "homeCode": "EVE",
-   "awayCode": "NEW",
-   "venue": "Goodison Park",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "14th (18 pts) vs 8th (25 pts)."
-  },
-  {
-   "id": "fd-560778",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Fulham",
-   "away": "Man City",
-   "homeCode": "FUL",
-   "awayCode": "MCI",
-   "venue": "Craven Cottage",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "17th (13 pts) vs 2nd (31 pts)."
-  },
-  {
-   "id": "fd-560779",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Leeds United",
-   "away": "Bournemouth",
-   "homeCode": "LEE",
-   "awayCode": "BOU",
-   "venue": "Elland Road",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "5th (27 pts) vs 11th (23 pts)."
-  },
-  {
-   "id": "fd-560780",
-   "utcDate": "2027-02-06T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 24",
-   "home": "Man United",
-   "away": "Chelsea",
-   "homeCode": "MUN",
-   "awayCode": "CHE",
-   "venue": "Old Trafford",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "20th (11 pts) vs 10th (23 pts)."
-  },
-  {
    "id": "fd-560781",
    "utcDate": "2027-02-06T15:00:00Z",
    "code": "PL",
@@ -11028,6 +10968,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "13th (18 pts) vs 6th (25 pts)."
+  },
+  {
+   "id": "fd-560780",
+   "utcDate": "2027-02-06T17:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Man United",
+   "away": "Chelsea",
+   "homeCode": "MUN",
+   "awayCode": "CHE",
+   "venue": "Old Trafford",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "20th (11 pts) vs 10th (23 pts)."
   },
   {
    "id": "fd-565950",
@@ -11315,6 +11270,36 @@
    "importance": "Relegation fight: 17th vs 18th, 0 points apart."
   },
   {
+   "id": "fd-560777",
+   "utcDate": "2027-02-07T14:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Everton",
+   "away": "Newcastle",
+   "homeCode": "EVE",
+   "awayCode": "NEW",
+   "venue": "Goodison Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "14th (18 pts) vs 8th (25 pts)."
+  },
+  {
+   "id": "fd-560778",
+   "utcDate": "2027-02-07T14:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Fulham",
+   "away": "Man City",
+   "homeCode": "FUL",
+   "awayCode": "MCI",
+   "venue": "Craven Cottage",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "17th (13 pts) vs 2nd (31 pts)."
+  },
+  {
    "id": "fd-565954",
    "utcDate": "2027-02-07T14:30:00Z",
    "code": "BL1",
@@ -11328,6 +11313,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "4th (29 pts) vs 7th (20 pts)."
+  },
+  {
+   "id": "fd-560772",
+   "utcDate": "2027-02-07T16:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 24",
+   "home": "Arsenal",
+   "away": "Liverpool",
+   "homeCode": "ARS",
+   "awayCode": "LIV",
+   "venue": "Emirates Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Top-four clash: 1st vs 4th, 8 points apart."
   },
   {
    "id": "fd-565955",
@@ -11360,38 +11360,8 @@
    "importance": "Le Classique: France's biggest rivalry. 1st vs 2nd: a direct title showdown with 8 points between them."
   },
   {
-   "id": "fd-560782",
-   "utcDate": "2027-02-10T20:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 25",
-   "home": "Everton",
-   "away": "Leeds United",
-   "homeCode": "EVE",
-   "awayCode": "LEE",
-   "venue": "Goodison Park",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "14th (18 pts) vs 5th (27 pts)."
-  },
-  {
-   "id": "fd-560783",
-   "utcDate": "2027-02-10T20:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 25",
-   "home": "Coventry City",
-   "away": "Liverpool",
-   "homeCode": "COV",
-   "awayCode": "LIV",
-   "venue": "Coventry Building Society Arena",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "15th (16 pts) vs 4th (29 pts)."
-  },
-  {
    "id": "fd-560784",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-09T19:30:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11406,7 +11376,7 @@
   },
   {
    "id": "fd-560785",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-09T19:30:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11421,7 +11391,7 @@
   },
   {
    "id": "fd-560786",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-09T19:30:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11435,8 +11405,53 @@
    "importance": "18th (12 pts) vs 6th (25 pts)."
   },
   {
+   "id": "fd-560790",
+   "utcDate": "2027-02-09T20:15:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 25",
+   "home": "Man United",
+   "away": "Brighton Hove",
+   "homeCode": "MUN",
+   "awayCode": "BHA",
+   "venue": "Old Trafford",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "20th (11 pts) vs 3rd (30 pts)."
+  },
+  {
+   "id": "fd-560782",
+   "utcDate": "2027-02-10T19:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 25",
+   "home": "Everton",
+   "away": "Leeds United",
+   "homeCode": "EVE",
+   "awayCode": "LEE",
+   "venue": "Goodison Park",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "14th (18 pts) vs 5th (27 pts)."
+  },
+  {
+   "id": "fd-560783",
+   "utcDate": "2027-02-10T19:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 25",
+   "home": "Coventry City",
+   "away": "Liverpool",
+   "homeCode": "COV",
+   "awayCode": "LIV",
+   "venue": "Coventry Building Society Arena",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "15th (16 pts) vs 4th (29 pts)."
+  },
+  {
    "id": "fd-560787",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-10T19:30:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11451,7 +11466,7 @@
   },
   {
    "id": "fd-560788",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-10T19:30:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11466,7 +11481,7 @@
   },
   {
    "id": "fd-560789",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-10T20:15:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -11480,23 +11495,8 @@
    "importance": "12th (20 pts) vs 2nd (31 pts)."
   },
   {
-   "id": "fd-560790",
-   "utcDate": "2027-02-10T20:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 25",
-   "home": "Man United",
-   "away": "Brighton Hove",
-   "homeCode": "MUN",
-   "awayCode": "BHA",
-   "venue": "Old Trafford",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "20th (11 pts) vs 3rd (30 pts)."
-  },
-  {
    "id": "fd-560791",
-   "utcDate": "2027-02-10T20:00:00Z",
+   "utcDate": "2027-02-11T20:00:00Z",
    "code": "PL",
    "competition": "Premier League",
    "stageLabel": "Matchday 25",
@@ -12230,6 +12230,21 @@
    "importance": "10th (20 pts) vs 14th (14 pts)."
   },
   {
+   "id": "fd-560797",
+   "utcDate": "2027-02-20T12:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 26",
+   "home": "Arsenal",
+   "away": "Fulham",
+   "homeCode": "ARS",
+   "awayCode": "FUL",
+   "venue": "Emirates Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "Arsenal are top of the table and face the 17th-placed side."
+  },
+  {
    "id": "fd-565966",
    "utcDate": "2027-02-20T14:30:00Z",
    "code": "BL1",
@@ -12290,21 +12305,6 @@
    "importance": "7th (20 pts) vs 17th (7 pts)."
   },
   {
-   "id": "fd-560792",
-   "utcDate": "2027-02-20T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 26",
-   "home": "Man City",
-   "away": "Newcastle",
-   "homeCode": "MCI",
-   "awayCode": "NEW",
-   "venue": "Etihad Stadium",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "2nd (31 pts) vs 8th (25 pts)."
-  },
-  {
    "id": "fd-560793",
    "utcDate": "2027-02-20T15:00:00Z",
    "code": "PL",
@@ -12350,66 +12350,6 @@
    "importance": "10th (23 pts) vs 19th (12 pts)."
   },
   {
-   "id": "fd-560796",
-   "utcDate": "2027-02-20T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 26",
-   "home": "Liverpool",
-   "away": "Hull City",
-   "homeCode": "LIV",
-   "awayCode": "HUL",
-   "venue": "Anfield",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "4th (29 pts) vs 9th (24 pts)."
-  },
-  {
-   "id": "fd-560797",
-   "utcDate": "2027-02-20T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 26",
-   "home": "Arsenal",
-   "away": "Fulham",
-   "homeCode": "ARS",
-   "awayCode": "FUL",
-   "venue": "Emirates Stadium",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "Arsenal are top of the table and face the 17th-placed side."
-  },
-  {
-   "id": "fd-560798",
-   "utcDate": "2027-02-20T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 26",
-   "home": "Nottingham",
-   "away": "Man United",
-   "homeCode": "NOT",
-   "awayCode": "MUN",
-   "venue": "The City Ground",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "13th (18 pts) vs 20th (11 pts)."
-  },
-  {
-   "id": "fd-560799",
-   "utcDate": "2027-02-20T15:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 26",
-   "home": "Brighton Hove",
-   "away": "Tottenham",
-   "homeCode": "BHA",
-   "awayCode": "TOT",
-   "venue": "The American Express Community Stadium",
-   "status": "SCHEDULED",
-   "highlight": null,
-   "importance": "3rd (30 pts) vs 12th (20 pts)."
-  },
-  {
    "id": "fd-560800",
    "utcDate": "2027-02-20T15:00:00Z",
    "code": "PL",
@@ -12438,6 +12378,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "5th (27 pts) vs 7th (25 pts)."
+  },
+  {
+   "id": "fd-560792",
+   "utcDate": "2027-02-20T17:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 26",
+   "home": "Man City",
+   "away": "Newcastle",
+   "homeCode": "MCI",
+   "awayCode": "NEW",
+   "venue": "Etihad Stadium",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "2nd (31 pts) vs 8th (25 pts)."
   },
   {
    "id": "fd-565971",
@@ -12755,6 +12710,21 @@
    "importance": "Lazio are top of the table and face the 10th-placed side."
   },
   {
+   "id": "fd-560796",
+   "utcDate": "2027-02-21T14:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 26",
+   "home": "Liverpool",
+   "away": "Hull City",
+   "homeCode": "LIV",
+   "awayCode": "HUL",
+   "venue": "Anfield",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "4th (29 pts) vs 9th (24 pts)."
+  },
+  {
    "id": "fd-565967",
    "utcDate": "2027-02-21T14:30:00Z",
    "code": "BL1",
@@ -12768,6 +12738,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "18th (6 pts) vs 11th (17 pts)."
+  },
+  {
+   "id": "fd-560798",
+   "utcDate": "2027-02-21T16:30:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 26",
+   "home": "Nottingham",
+   "away": "Man United",
+   "homeCode": "NOT",
+   "awayCode": "MUN",
+   "venue": "The City Ground",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "13th (18 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-565969",
