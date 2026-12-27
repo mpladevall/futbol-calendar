@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:07:45.810Z",
+ "updated": "2026-12-27T01:32:29.663Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -757,6 +757,19 @@
     },
     {
      "pos": 2,
+     "team": "Man City",
+     "played": 17,
+     "won": 10,
+     "draw": 4,
+     "lost": 3,
+     "gf": 34,
+     "ga": 22,
+     "gd": 12,
+     "pts": 34,
+     "highlight": null
+    },
+    {
+     "pos": 3,
      "team": "Brighton Hove",
      "played": 17,
      "won": 10,
@@ -769,27 +782,14 @@
      "highlight": null
     },
     {
-     "pos": 3,
-     "team": "Man City",
-     "played": 16,
-     "won": 9,
-     "draw": 4,
-     "lost": 3,
-     "gf": 32,
-     "ga": 21,
-     "gd": 11,
-     "pts": 31,
-     "highlight": null
-    },
-    {
      "pos": 4,
      "team": "Liverpool",
      "played": 17,
      "won": 8,
      "draw": 6,
      "lost": 3,
-     "gf": 23,
-     "ga": 16,
+     "gf": 24,
+     "ga": 17,
      "gd": 7,
      "pts": 30,
      "highlight": null
@@ -840,8 +840,8 @@
      "won": 6,
      "draw": 7,
      "lost": 4,
-     "gf": 22,
-     "ga": 16,
+     "gf": 23,
+     "ga": 17,
      "gd": 6,
      "pts": 25,
      "highlight": null
@@ -849,13 +849,13 @@
     {
      "pos": 9,
      "team": "Newcastle",
-     "played": 16,
+     "played": 17,
      "won": 7,
      "draw": 4,
-     "lost": 5,
-     "gf": 25,
-     "ga": 21,
-     "gd": 4,
+     "lost": 6,
+     "gf": 26,
+     "ga": 23,
+     "gd": 3,
      "pts": 25,
      "highlight": null
     },
@@ -5921,11 +5921,13 @@
    "homeCode": "HUL",
    "awayCode": "LIV",
    "venue": "Kingston Communications Stadium",
-   "status": "LIVE",
-   "homeGoals": 0,
-   "awayGoals": 0,
+   "status": "FINISHED",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "draw",
+   "note": null,
    "highlight": null,
-   "importance": "8th (25 pts) vs 4th (30 pts)."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-560707",
@@ -5938,9 +5940,13 @@
    "homeCode": "NEW",
    "awayCode": "MCI",
    "venue": "St. James' Park",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "away",
+   "note": null,
    "highlight": null,
-   "importance": "9th (25 pts) vs 3rd (31 pts)."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-560706",
@@ -6015,7 +6021,7 @@
    "venue": "Tottenham Hotspur Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (23 pts) vs 2nd (33 pts)."
+   "importance": "11th (23 pts) vs 3rd (33 pts)."
   },
   {
    "id": "fd-560720",
@@ -6030,7 +6036,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (18 pts) vs 3rd (31 pts)."
+   "importance": "14th (18 pts) vs 2nd (34 pts)."
   },
   {
    "id": "fd-560712",
@@ -6180,7 +6186,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (33 pts) vs 20th (11 pts)."
+   "importance": "3rd (33 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-564807",
@@ -6615,7 +6621,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (31 pts) vs 11th (23 pts)."
+   "importance": "2nd (34 pts) vs 11th (23 pts)."
   },
   {
    "id": "fd-558472",
@@ -6780,7 +6786,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (33 pts) vs 12th (23 pts)."
+   "importance": "3rd (33 pts) vs 12th (23 pts)."
   },
   {
    "id": "fd-560736",
@@ -6975,7 +6981,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 3rd (31 pts)."
+   "importance": "6th (27 pts) vs 2nd (34 pts)."
   },
   {
    "id": "fd-558460",
@@ -7770,7 +7776,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (31 pts) vs 13th (18 pts)."
+   "importance": "2nd (34 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-560744",
@@ -8310,7 +8316,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 2nd (33 pts)."
+   "importance": "7th (26 pts) vs 3rd (33 pts)."
   },
   {
    "id": "fd-575292",
@@ -8895,7 +8901,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Top-four clash: 2nd vs 3rd, 2 points apart."
+   "importance": "Top-four clash: 3rd vs 2nd, 1 point apart."
   },
   {
    "id": "fd-564828",
@@ -9690,7 +9696,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 2nd (33 pts)."
+   "importance": "9th (25 pts) vs 3rd (33 pts)."
   },
   {
    "id": "fd-560771",
@@ -10230,7 +10236,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Top-four clash: 3rd vs 1st, 6 points apart."
+   "importance": "1st vs 2nd: a direct title showdown with 3 points between them."
   },
   {
    "id": "fd-565945",
@@ -10545,7 +10551,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (33 pts) vs 8th (25 pts)."
+   "importance": "3rd (33 pts) vs 8th (25 pts)."
   },
   {
    "id": "fd-560774",
@@ -10920,7 +10926,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (13 pts) vs 3rd (31 pts)."
+   "importance": "17th (13 pts) vs 2nd (34 pts)."
   },
   {
    "id": "fd-565954",
@@ -11040,7 +11046,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (11 pts) vs 2nd (33 pts)."
+   "importance": "20th (11 pts) vs 3rd (33 pts)."
   },
   {
    "id": "fd-560782",
@@ -11115,7 +11121,7 @@
    "venue": "Tottenham Hotspur Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "11th (23 pts) vs 3rd (31 pts)."
+   "importance": "11th (23 pts) vs 2nd (34 pts)."
   },
   {
    "id": "fd-560791",
@@ -12015,7 +12021,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (31 pts) vs 9th (25 pts)."
+   "importance": "2nd (34 pts) vs 9th (25 pts)."
   },
   {
    "id": "fd-565971",
@@ -12420,7 +12426,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (33 pts) vs 11th (23 pts)."
+   "importance": "3rd (33 pts) vs 11th (23 pts)."
   }
  ]
 }
