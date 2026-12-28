@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:31:20.087Z",
+ "updated": "2026-12-28T02:12:13.244Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -745,14 +745,14 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "played": 16,
+     "played": 17,
      "won": 11,
-     "draw": 4,
+     "draw": 5,
      "lost": 1,
-     "gf": 28,
-     "ga": 14,
+     "gf": 29,
+     "ga": 15,
      "gd": 14,
-     "pts": 37,
+     "pts": 38,
      "highlight": null
     },
     {
@@ -978,6 +978,19 @@
     },
     {
      "pos": 19,
+     "team": "Crystal Palace",
+     "played": 17,
+     "won": 3,
+     "draw": 4,
+     "lost": 10,
+     "gf": 23,
+     "ga": 39,
+     "gd": -16,
+     "pts": 13,
+     "highlight": null
+    },
+    {
+     "pos": 20,
      "team": "Ipswich Town",
      "played": 17,
      "won": 3,
@@ -987,19 +1000,6 @@
      "ga": 35,
      "gd": -17,
      "pts": 13,
-     "highlight": null
-    },
-    {
-     "pos": 20,
-     "team": "Crystal Palace",
-     "played": 16,
-     "won": 3,
-     "draw": 3,
-     "lost": 10,
-     "gf": 22,
-     "ga": 38,
-     "gd": -16,
-     "pts": 12,
      "highlight": null
     }
    ]
@@ -1749,101 +1749,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd-565869",
-   "utcDate": "2026-11-27T19:30:00Z",
-   "code": "BL1",
-   "competition": "Bundesliga",
-   "stageLabel": "Matchday 11",
-   "home": "Bremen",
-   "away": "M'gladbach",
-   "homeCode": "SVW",
-   "awayCode": "BMG",
-   "venue": "Weserstadion",
-   "status": "FINISHED",
-   "homeGoals": 3,
-   "awayGoals": 3,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 11"
-  },
-  {
-   "id": "fd-558515",
-   "utcDate": "2026-11-27T19:45:00Z",
-   "code": "SA",
-   "competition": "Serie A",
-   "stageLabel": "Matchday 13",
-   "home": "Venezia FC",
-   "away": "Bologna",
-   "homeCode": "VEN",
-   "awayCode": "BOL",
-   "venue": "Stadio Pierluigi Penzo",
-   "status": "FINISHED",
-   "homeGoals": 0,
-   "awayGoals": 0,
-   "winner": "draw",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 13"
-  },
-  {
-   "id": "fd-559616",
-   "utcDate": "2026-11-27T19:45:00Z",
-   "code": "FL1",
-   "competition": "Ligue 1",
-   "stageLabel": "Matchday 12",
-   "home": "Brest",
-   "away": "Paris FC",
-   "homeCode": "BRE",
-   "awayCode": "PFC",
-   "venue": "Stade Francis-Le Blé",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 12"
-  },
-  {
-   "id": "fd-564765",
-   "utcDate": "2026-11-27T20:00:00Z",
-   "code": "PD",
-   "competition": "La Liga",
-   "stageLabel": "Matchday 14",
-   "home": "Levante",
-   "away": "Santander",
-   "homeCode": "LEV",
-   "awayCode": "SAN",
-   "venue": "Estadio Ciudad de Valencia",
-   "status": "FINISHED",
-   "homeGoals": 1,
-   "awayGoals": 3,
-   "winner": "away",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 14"
-  },
-  {
-   "id": "fd-560658",
-   "utcDate": "2026-11-27T20:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 12",
-   "home": "Nottingham",
-   "away": "Chelsea",
-   "homeCode": "NOT",
-   "awayCode": "CHE",
-   "venue": "The City Ground",
-   "status": "FINISHED",
-   "homeGoals": 3,
-   "awayGoals": 2,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 12"
-  },
   {
    "id": "fd-564760",
    "utcDate": "2026-11-28T13:00:00Z",
@@ -5997,9 +5902,13 @@
    "homeCode": "CRY",
    "awayCode": "ARS",
    "venue": "Selhurst Park",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "draw",
+   "note": null,
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 20th-placed side."
+   "importance": "Matchday 17"
   },
   {
    "id": "fd-560716",
@@ -6119,7 +6028,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (12 pts) vs 12th (23 pts)."
+   "importance": "19th (13 pts) vs 12th (23 pts)."
   },
   {
    "id": "fd-560714",
@@ -6149,7 +6058,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 8th (26 pts)."
+   "importance": "20th (13 pts) vs 8th (26 pts)."
   },
   {
    "id": "fd-560724",
@@ -6254,7 +6163,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 20th (12 pts)."
+   "importance": "7th (26 pts) vs 19th (13 pts)."
   },
   {
    "id": "fd-560725",
@@ -6269,7 +6178,7 @@
    "venue": "Emirates Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 19th-placed side."
+   "importance": "Arsenal are top of the table and face the 20th-placed side."
   },
   {
    "id": "fd-560726",
@@ -6944,7 +6853,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (12 pts) vs 8th (26 pts)."
+   "importance": "19th (13 pts) vs 8th (26 pts)."
   },
   {
    "id": "fd-560741",
@@ -6959,7 +6868,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 16th, 3 points apart."
+   "importance": "Relegation fight: 20th vs 16th, 3 points apart."
   },
   {
    "id": "fd-558467",
@@ -7814,7 +7723,7 @@
    "venue": "Anfield",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (30 pts) vs 20th (12 pts)."
+   "importance": "4th (30 pts) vs 19th (13 pts)."
   },
   {
    "id": "fd-560750",
@@ -8159,7 +8068,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 19th (13 pts)."
+   "importance": "12th (23 pts) vs 20th (13 pts)."
   },
   {
    "id": "fd-558444",
@@ -8744,7 +8653,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 9th (25 pts)."
+   "importance": "20th (13 pts) vs 9th (25 pts)."
   },
   {
    "id": "fd-560758",
@@ -9134,7 +9043,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (12 pts) vs 11th (23 pts)."
+   "importance": "19th (13 pts) vs 11th (23 pts)."
   },
   {
    "id": "fd-558437",
@@ -9719,7 +9628,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (28 pts) vs 19th (13 pts)."
+   "importance": "5th (28 pts) vs 20th (13 pts)."
   },
   {
    "id": "fd-559565",
@@ -10154,7 +10063,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 20th (12 pts)."
+   "importance": "9th (25 pts) vs 19th (13 pts)."
   },
   {
    "id": "fd-560766",
@@ -10244,7 +10153,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "1st vs 2nd: a direct title showdown with 3 points between them."
+   "importance": "1st vs 2nd: a direct title showdown with 4 points between them."
   },
   {
    "id": "fd-565945",
@@ -10469,7 +10378,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 11th (23 pts)."
+   "importance": "20th (13 pts) vs 11th (23 pts)."
   },
   {
    "id": "fd-565947",
@@ -10589,7 +10498,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 20th vs 16th, 4 points apart."
+   "importance": "Relegation fight: 19th vs 16th, 3 points apart."
   },
   {
    "id": "fd-560781",
@@ -10964,7 +10873,7 @@
    "venue": "Emirates Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Top-four clash: 1st vs 4th, 7 points apart."
+   "importance": "Top-four clash: 1st vs 4th, 8 points apart."
   },
   {
    "id": "fd-565955",
@@ -11039,7 +10948,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (12 pts) vs 7th (26 pts)."
+   "importance": "19th (13 pts) vs 7th (26 pts)."
   },
   {
    "id": "fd-560790",
@@ -11144,7 +11053,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 19th-placed side."
+   "importance": "Arsenal are top of the table and face the 20th-placed side."
   },
   {
    "id": "fd-565959",
@@ -11954,7 +11863,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 20th (12 pts)."
+   "importance": "12th (23 pts) vs 19th (13 pts)."
   },
   {
    "id": "fd-560794",
@@ -11984,7 +11893,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (26 pts) vs 19th (13 pts)."
+   "importance": "8th (26 pts) vs 20th (13 pts)."
   },
   {
    "id": "fd-560800",
@@ -12435,6 +12344,21 @@
    "status": "SCHEDULED",
    "highlight": null,
    "importance": "3rd (33 pts) vs 11th (23 pts)."
+  },
+  {
+   "id": "fd-560807",
+   "utcDate": "2027-02-26T20:00:00Z",
+   "code": "PL",
+   "competition": "Premier League",
+   "stageLabel": "Matchday 27",
+   "home": "Fulham",
+   "away": "Leeds United",
+   "homeCode": "FUL",
+   "awayCode": "LEE",
+   "venue": "Craven Cottage",
+   "status": "SCHEDULED",
+   "highlight": null,
+   "importance": "18th (13 pts) vs 6th (27 pts)."
   }
  ]
 }
