@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:53:57.996Z",
+ "updated": "2026-12-30T20:17:31.592Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -745,14 +745,14 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "played": 17,
+     "played": 18,
      "won": 11,
-     "draw": 5,
+     "draw": 6,
      "lost": 1,
-     "gf": 29,
-     "ga": 15,
+     "gf": 30,
+     "ga": 16,
      "gd": 14,
-     "pts": 38,
+     "pts": 39,
      "highlight": null
     },
     {
@@ -822,19 +822,32 @@
     },
     {
      "pos": 7,
-     "team": "Brentford",
-     "played": 17,
-     "won": 6,
-     "draw": 8,
-     "lost": 3,
-     "gf": 29,
-     "ga": 17,
-     "gd": 12,
-     "pts": 26,
+     "team": "Newcastle",
+     "played": 18,
+     "won": 8,
+     "draw": 4,
+     "lost": 6,
+     "gf": 28,
+     "ga": 23,
+     "gd": 5,
+     "pts": 28,
      "highlight": null
     },
     {
      "pos": 8,
+     "team": "Brentford",
+     "played": 18,
+     "won": 6,
+     "draw": 9,
+     "lost": 3,
+     "gf": 30,
+     "ga": 18,
+     "gd": 12,
+     "pts": 27,
+     "highlight": null
+    },
+    {
+     "pos": 9,
      "team": "Chelsea",
      "played": 17,
      "won": 8,
@@ -844,19 +857,6 @@
      "ga": 30,
      "gd": 3,
      "pts": 26,
-     "highlight": null
-    },
-    {
-     "pos": 9,
-     "team": "Newcastle",
-     "played": 17,
-     "won": 7,
-     "draw": 4,
-     "lost": 6,
-     "gf": 26,
-     "ga": 23,
-     "gd": 3,
-     "pts": 25,
      "highlight": null
     },
     {
@@ -888,14 +888,14 @@
     {
      "pos": 12,
      "team": "Bournemouth",
-     "played": 17,
+     "played": 18,
      "won": 6,
-     "draw": 5,
+     "draw": 6,
      "lost": 6,
      "gf": 22,
      "ga": 23,
      "gd": -1,
-     "pts": 23,
+     "pts": 24,
      "highlight": null
     },
     {
@@ -914,79 +914,79 @@
     {
      "pos": 14,
      "team": "Nottingham",
-     "played": 17,
+     "played": 18,
      "won": 4,
      "draw": 6,
-     "lost": 7,
+     "lost": 8,
      "gf": 17,
-     "ga": 23,
-     "gd": -6,
+     "ga": 25,
+     "gd": -8,
      "pts": 18,
      "highlight": null
     },
     {
      "pos": 15,
      "team": "Sunderland",
-     "played": 17,
+     "played": 18,
      "won": 4,
      "draw": 5,
-     "lost": 8,
+     "lost": 9,
      "gf": 16,
-     "ga": 25,
-     "gd": -9,
+     "ga": 26,
+     "gd": -10,
      "pts": 17,
      "highlight": null
     },
     {
      "pos": 16,
-     "team": "Coventry City",
-     "played": 17,
-     "won": 5,
-     "draw": 1,
-     "lost": 11,
-     "gf": 18,
-     "ga": 37,
-     "gd": -19,
-     "pts": 16,
+     "team": "Man United",
+     "played": 18,
+     "won": 4,
+     "draw": 5,
+     "lost": 9,
+     "gf": 24,
+     "ga": 35,
+     "gd": -11,
+     "pts": 17,
      "highlight": null
     },
     {
      "pos": 17,
-     "team": "Man United",
-     "played": 17,
-     "won": 3,
-     "draw": 5,
-     "lost": 9,
-     "gf": 23,
-     "ga": 35,
-     "gd": -12,
-     "pts": 14,
+     "team": "Coventry City",
+     "played": 18,
+     "won": 5,
+     "draw": 2,
+     "lost": 11,
+     "gf": 19,
+     "ga": 38,
+     "gd": -19,
+     "pts": 17,
      "highlight": null
     },
     {
      "pos": 18,
      "team": "Fulham",
-     "played": 17,
+     "played": 18,
      "won": 2,
-     "draw": 7,
+     "draw": 8,
      "lost": 8,
-     "gf": 15,
-     "ga": 27,
+     "gf": 16,
+     "ga": 28,
      "gd": -12,
-     "pts": 13,
+     "pts": 14,
      "highlight": null
     },
     {
      "pos": 19,
      "team": "Crystal Palace",
-     "played": 17,
+     "played": 18,
      "won": 3,
-     "draw": 4,
+     "draw": 5,
      "lost": 10,
      "gf": 23,
      "ga": 39,
      "gd": -16,
-     "pts": 13,
+     "pts": 14,
      "highlight": null
     },
     {
@@ -5218,7 +5218,9 @@
    "homeCode": "FUL",
    "awayCode": "ARS",
    "venue": "Craven Cottage",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 1,
+   "awayGoals": 1,
    "highlight": null,
    "importance": "Arsenal are top of the table and face the 18th-placed side."
   },
@@ -5233,9 +5235,11 @@
    "homeCode": "COV",
    "awayCode": "BRE",
    "venue": "Coventry Building Society Arena",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 1,
+   "awayGoals": 1,
    "highlight": null,
-   "importance": "16th (16 pts) vs 7th (26 pts)."
+   "importance": "17th (17 pts) vs 8th (27 pts)."
   },
   {
    "id": "fd-560715",
@@ -5248,9 +5252,11 @@
    "homeCode": "NEW",
    "awayCode": "NOT",
    "venue": "St. James' Park",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 2,
+   "awayGoals": 0,
    "highlight": null,
-   "importance": "9th (25 pts) vs 14th (18 pts)."
+   "importance": "7th (28 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-560717",
@@ -5263,9 +5269,11 @@
    "homeCode": "MUN",
    "awayCode": "SUN",
    "venue": "Old Trafford",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 1,
+   "awayGoals": 0,
    "highlight": null,
-   "importance": "17th (14 pts) vs 15th (17 pts)."
+   "importance": "16th (17 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-560721",
@@ -5278,9 +5286,11 @@
    "homeCode": "CRY",
    "awayCode": "BOU",
    "venue": "Selhurst Park",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 0,
+   "awayGoals": 0,
    "highlight": null,
-   "importance": "19th (13 pts) vs 12th (23 pts)."
+   "importance": "19th (14 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-560714",
@@ -5310,7 +5320,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "20th (13 pts) vs 8th (26 pts)."
+   "importance": "20th (13 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-560724",
@@ -5355,7 +5365,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (34 pts) vs 17th (14 pts)."
+   "importance": "3rd (34 pts) vs 16th (17 pts)."
   },
   {
    "id": "fd-564807",
@@ -5415,7 +5425,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 19th (13 pts)."
+   "importance": "8th (27 pts) vs 19th (14 pts)."
   },
   {
    "id": "fd-560725",
@@ -5460,7 +5470,7 @@
    "venue": "Anfield",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (30 pts) vs 16th (16 pts)."
+   "importance": "5th (30 pts) vs 17th (17 pts)."
   },
   {
    "id": "fd-560729",
@@ -5475,7 +5485,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (18 pts) vs 18th (13 pts)."
+   "importance": "14th (18 pts) vs 18th (14 pts)."
   },
   {
    "id": "fd-564800",
@@ -5550,7 +5560,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 6th (28 pts)."
+   "importance": "12th (24 pts) vs 6th (28 pts)."
   },
   {
    "id": "fd-558475",
@@ -5685,7 +5695,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (26 pts) vs 9th (25 pts)."
+   "importance": "9th (26 pts) vs 7th (28 pts)."
   },
   {
    "id": "fd-558469",
@@ -5940,7 +5950,7 @@
    "venue": "Emirates Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 7th-placed side."
+   "importance": "Arsenal are top of the table and face the 8th-placed side."
   },
   {
    "id": "fd-560735",
@@ -5955,7 +5965,7 @@
    "venue": "The American Express Community Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (34 pts) vs 12th (23 pts)."
+   "importance": "3rd (34 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-560736",
@@ -6090,7 +6100,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (13 pts) vs 11th (24 pts)."
+   "importance": "18th (14 pts) vs 11th (24 pts)."
   },
   {
    "id": "fd-560740",
@@ -6105,7 +6115,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 8th (26 pts)."
+   "importance": "19th (14 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-560741",
@@ -6120,7 +6130,7 @@
    "venue": "Portman Road Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 20th vs 16th, 3 points apart."
+   "importance": "Relegation fight: 20th vs 17th, 4 points apart."
   },
   {
    "id": "fd-558467",
@@ -6195,7 +6205,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 9th (25 pts)."
+   "importance": "16th (17 pts) vs 7th (28 pts)."
   },
   {
    "id": "fd-565908",
@@ -6855,7 +6865,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (16 pts) vs 13th (19 pts)."
+   "importance": "17th (17 pts) vs 13th (19 pts)."
   },
   {
    "id": "fd-564820",
@@ -6990,7 +7000,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (26 pts) vs 15th (17 pts)."
+   "importance": "9th (26 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-560749",
@@ -7005,7 +7015,7 @@
    "venue": "Anfield",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "5th (30 pts) vs 19th (13 pts)."
+   "importance": "5th (30 pts) vs 19th (14 pts)."
   },
   {
    "id": "fd-560750",
@@ -7035,7 +7045,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 18th (13 pts)."
+   "importance": "7th (28 pts) vs 18th (14 pts)."
   },
   {
    "id": "fd-564827",
@@ -7110,7 +7120,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (28 pts) vs 17th (14 pts)."
+   "importance": "6th (28 pts) vs 16th (17 pts)."
   },
   {
    "id": "fd-565921",
@@ -7260,7 +7270,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 20th (13 pts)."
+   "importance": "12th (24 pts) vs 20th (13 pts)."
   },
   {
    "id": "fd-558444",
@@ -7485,7 +7495,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 3rd (34 pts)."
+   "importance": "8th (27 pts) vs 3rd (34 pts)."
   },
   {
    "id": "fd-575292",
@@ -7920,7 +7930,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (13 pts) vs 6th (28 pts)."
+   "importance": "18th (14 pts) vs 6th (28 pts)."
   },
   {
    "id": "fd-559569",
@@ -7965,7 +7975,7 @@
    "venue": "Emirates Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 9th-placed side."
+   "importance": "Arsenal are top of the table and face the 7th-placed side."
   },
   {
    "id": "fd-565930",
@@ -8250,7 +8260,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (19 pts) vs 7th (26 pts)."
+   "importance": "13th (19 pts) vs 8th (27 pts)."
   },
   {
    "id": "fd-560754",
@@ -8265,7 +8275,7 @@
    "venue": "Stadium of Light",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "15th (17 pts) vs 16th (16 pts)."
+   "importance": "15th (17 pts) vs 17th (17 pts)."
   },
   {
    "id": "fd-560755",
@@ -8280,7 +8290,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (18 pts) vs 12th (23 pts)."
+   "importance": "14th (18 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-560761",
@@ -8295,7 +8305,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 11th (24 pts)."
+   "importance": "19th (14 pts) vs 11th (24 pts)."
   },
   {
    "id": "fd-558437",
@@ -8370,7 +8380,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "England's two most decorated clubs meet. 17th (14 pts) vs 5th (30 pts)."
+   "importance": "England's two most decorated clubs meet. 16th (17 pts) vs 5th (30 pts)."
   },
   {
    "id": "fd-565937",
@@ -8475,7 +8485,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (30 pts) vs 8th (26 pts)."
+   "importance": "4th (30 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-575281",
@@ -8865,7 +8875,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 3rd (34 pts)."
+   "importance": "7th (28 pts) vs 3rd (34 pts)."
   },
   {
    "id": "fd-560771",
@@ -8910,7 +8920,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (26 pts) vs 14th (18 pts)."
+   "importance": "9th (26 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-565946",
@@ -9315,7 +9325,7 @@
    "venue": "Kingston Communications Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (25 pts) vs 19th (13 pts)."
+   "importance": "10th (25 pts) vs 19th (14 pts)."
   },
   {
    "id": "fd-560766",
@@ -9330,7 +9340,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (16 pts) vs 4th (30 pts)."
+   "importance": "17th (17 pts) vs 4th (30 pts)."
   },
   {
    "id": "fd-560767",
@@ -9345,7 +9355,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 18th (13 pts)."
+   "importance": "12th (24 pts) vs 18th (14 pts)."
   },
   {
    "id": "fd-559560",
@@ -9405,7 +9415,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "1st vs 2nd: a direct title showdown with 3 points between them."
+   "importance": "1st vs 2nd: a direct title showdown with 4 points between them."
   },
   {
    "id": "fd-565945",
@@ -9465,7 +9475,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 17th (14 pts)."
+   "importance": "8th (27 pts) vs 16th (17 pts)."
   },
   {
    "id": "fd-565952",
@@ -9495,7 +9505,7 @@
    "venue": "Elland Road",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "4th (30 pts) vs 12th (23 pts)."
+   "importance": "4th (30 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-559550",
@@ -9750,7 +9760,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Relegation fight: 19th vs 16th, 3 points apart."
+   "importance": "Relegation fight: 19th vs 17th, 3 points apart."
   },
   {
    "id": "fd-560781",
@@ -9765,7 +9775,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (18 pts) vs 7th (26 pts)."
+   "importance": "14th (18 pts) vs 8th (27 pts)."
   },
   {
    "id": "fd-560780",
@@ -9780,7 +9790,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 8th (26 pts)."
+   "importance": "16th (17 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-565950",
@@ -10080,7 +10090,7 @@
    "venue": "Goodison Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (19 pts) vs 9th (25 pts)."
+   "importance": "13th (19 pts) vs 7th (28 pts)."
   },
   {
    "id": "fd-560778",
@@ -10095,7 +10105,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (13 pts) vs 2nd (35 pts)."
+   "importance": "18th (14 pts) vs 2nd (35 pts)."
   },
   {
    "id": "fd-565954",
@@ -10185,7 +10195,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (28 pts) vs 12th (23 pts)."
+   "importance": "6th (28 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-560786",
@@ -10200,7 +10210,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 7th (26 pts)."
+   "importance": "19th (14 pts) vs 8th (27 pts)."
   },
   {
    "id": "fd-560790",
@@ -10215,7 +10225,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "17th (14 pts) vs 3rd (34 pts)."
+   "importance": "16th (17 pts) vs 3rd (34 pts)."
   },
   {
    "id": "fd-560782",
@@ -10245,7 +10255,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (16 pts) vs 5th (30 pts)."
+   "importance": "17th (17 pts) vs 5th (30 pts)."
   },
   {
    "id": "fd-560787",
@@ -10260,7 +10270,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 8th (26 pts)."
+   "importance": "7th (28 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-560788",
@@ -10275,7 +10285,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (13 pts) vs 14th (18 pts)."
+   "importance": "18th (14 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-560789",
@@ -11115,7 +11125,7 @@
    "venue": "Vitality Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "12th (23 pts) vs 19th (13 pts)."
+   "importance": "12th (24 pts) vs 19th (14 pts)."
   },
   {
    "id": "fd-560794",
@@ -11130,7 +11140,7 @@
    "venue": "Griffin Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "7th (26 pts) vs 16th (16 pts)."
+   "importance": "8th (27 pts) vs 17th (17 pts)."
   },
   {
    "id": "fd-560795",
@@ -11145,7 +11155,7 @@
    "venue": "Stamford Bridge",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (26 pts) vs 20th (13 pts)."
+   "importance": "9th (26 pts) vs 20th (13 pts)."
   },
   {
    "id": "fd-560800",
@@ -11190,7 +11200,7 @@
    "venue": "Etihad Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (35 pts) vs 9th (25 pts)."
+   "importance": "2nd (35 pts) vs 7th (28 pts)."
   },
   {
    "id": "fd-565971",
@@ -11550,7 +11560,7 @@
    "venue": "The City Ground",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (18 pts) vs 17th (14 pts)."
+   "importance": "14th (18 pts) vs 16th (17 pts)."
   },
   {
    "id": "fd-565969",
@@ -11610,7 +11620,7 @@
    "venue": "Craven Cottage",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "18th (13 pts) vs 4th (30 pts)."
+   "importance": "18th (14 pts) vs 4th (30 pts)."
   },
   {
    "id": "fd-565974",
@@ -11895,7 +11905,7 @@
    "venue": "Selhurst Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (13 pts) vs 15th (17 pts)."
+   "importance": "19th (14 pts) vs 15th (17 pts)."
   },
   {
    "id": "fd-560804",
@@ -11925,7 +11935,7 @@
    "venue": "Coventry Building Society Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "16th (16 pts) vs 12th (23 pts)."
+   "importance": "17th (17 pts) vs 12th (24 pts)."
   },
   {
    "id": "fd-560806",
@@ -11955,7 +11965,7 @@
    "venue": "St. James' Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "9th (25 pts) vs 7th (26 pts)."
+   "importance": "7th (28 pts) vs 8th (27 pts)."
   },
   {
    "id": "fd-560809",
@@ -12285,7 +12295,7 @@
    "venue": "Villa Park",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (28 pts) vs 8th (26 pts)."
+   "importance": "6th (28 pts) vs 9th (26 pts)."
   },
   {
    "id": "fd-560803",
@@ -12300,7 +12310,7 @@
    "venue": "Old Trafford",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "Arsenal are top of the table and face the 17th-placed side."
+   "importance": "Arsenal are top of the table and face the 16th-placed side."
   },
   {
    "id": "fd-559522",
