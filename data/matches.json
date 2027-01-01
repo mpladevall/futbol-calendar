@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:35:20.379Z",
+ "updated": "2027-01-01T02:47:08.560Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -1749,25 +1749,6 @@
   }
  },
  "matches": [
-  {
-   "id": "fd-560668",
-   "utcDate": "2026-12-01T20:00:00Z",
-   "code": "PL",
-   "competition": "Premier League",
-   "stageLabel": "Matchday 13",
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "homeCode": "COV",
-   "awayCode": "IPS",
-   "venue": "Coventry Building Society Arena",
-   "status": "FINISHED",
-   "homeGoals": 2,
-   "awayGoals": 0,
-   "winner": "home",
-   "note": null,
-   "highlight": null,
-   "importance": "Matchday 13"
-  },
   {
    "id": "fd-564855",
    "utcDate": "2026-12-02T18:00:00Z",
