@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:44:14.581Z",
+ "updated": "2027-01-02T12:17:42.403Z",
  "standings": {
   "PD": {
    "name": "La Liga",
@@ -1405,27 +1405,27 @@
     {
      "pos": 13,
      "team": "Cagliari",
-     "played": 16,
+     "played": 17,
      "won": 5,
-     "draw": 2,
+     "draw": 3,
      "lost": 9,
-     "gf": 11,
-     "ga": 22,
+     "gf": 12,
+     "ga": 23,
      "gd": -11,
-     "pts": 17,
+     "pts": 18,
      "highlight": null
     },
     {
      "pos": 14,
      "team": "Genoa",
-     "played": 16,
+     "played": 17,
      "won": 5,
-     "draw": 2,
+     "draw": 3,
      "lost": 9,
-     "gf": 15,
-     "ga": 27,
+     "gf": 16,
+     "ga": 28,
      "gd": -12,
-     "pts": 17,
+     "pts": 18,
      "highlight": null
     },
     {
@@ -5104,9 +5104,11 @@
    "homeCode": "CAG",
    "awayCode": "GEN",
    "venue": "Sardegna Arena",
-   "status": "SCHEDULED",
+   "status": "LIVE",
+   "homeGoals": 1,
+   "awayGoals": 1,
    "highlight": null,
-   "importance": "13th (17 pts) vs 14th (17 pts)."
+   "importance": "13th (18 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-560730",
@@ -5676,7 +5678,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 12th (19 pts)."
+   "importance": "14th (18 pts) vs 12th (19 pts)."
   },
   {
    "id": "fd-558462",
@@ -5946,7 +5948,7 @@
    "venue": "Stadio San Paolo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "10th (21 pts) vs 13th (17 pts)."
+   "importance": "10th (21 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-560734",
@@ -6156,7 +6158,7 @@
    "venue": "Stadio Renato Dall'Ara",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "8th (25 pts) vs 14th (17 pts)."
+   "importance": "8th (25 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-564810",
@@ -6366,7 +6368,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (17 pts) vs 15th (15 pts)."
+   "importance": "13th (18 pts) vs 15th (15 pts)."
   },
   {
    "id": "fd-558450",
@@ -6651,7 +6653,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (17 pts) vs 5th (33 pts)."
+   "importance": "13th (18 pts) vs 5th (33 pts)."
   },
   {
    "id": "fd-565922",
@@ -7176,7 +7178,7 @@
    "venue": "Allianz Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 14th (17 pts)."
+   "importance": "6th (27 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-559577",
@@ -8001,7 +8003,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 20th (11 pts)."
+   "importance": "14th (18 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-560753",
@@ -8196,7 +8198,7 @@
    "venue": "Allianz Stadium",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "6th (27 pts) vs 13th (17 pts)."
+   "importance": "6th (27 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-559568",
@@ -8991,7 +8993,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 16th (13 pts)."
+   "importance": "14th (18 pts) vs 16th (13 pts)."
   },
   {
    "id": "fd-558425",
@@ -9006,7 +9008,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (17 pts) vs 20th (11 pts)."
+   "importance": "13th (18 pts) vs 20th (11 pts)."
   },
   {
    "id": "fd-558426",
@@ -9711,7 +9713,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "2nd (37 pts) vs 13th (17 pts)."
+   "importance": "2nd (37 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-558411",
@@ -9756,7 +9758,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 14th (17 pts)."
+   "importance": "19th (11 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-558414",
@@ -10566,7 +10568,7 @@
    "venue": "Stadio Comunale Luigi Ferraris",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "14th (17 pts) vs 9th (23 pts)."
+   "importance": "14th (18 pts) vs 9th (23 pts)."
   },
   {
    "id": "fd-558407",
@@ -11226,7 +11228,7 @@
    "venue": "Stadio Giuseppe Meazza",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "3rd (35 pts) vs 14th (17 pts)."
+   "importance": "3rd (35 pts) vs 14th (18 pts)."
   },
   {
    "id": "fd-558396",
@@ -11241,7 +11243,7 @@
    "venue": "Stadio Pierluigi Penzo",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "19th (11 pts) vs 13th (17 pts)."
+   "importance": "19th (11 pts) vs 13th (18 pts)."
   },
   {
    "id": "fd-558397",
@@ -11916,7 +11918,7 @@
    "venue": "Sardegna Arena",
    "status": "SCHEDULED",
    "highlight": null,
-   "importance": "13th (17 pts) vs 18th (12 pts)."
+   "importance": "13th (18 pts) vs 18th (12 pts)."
   },
   {
    "id": "fd-558381",
